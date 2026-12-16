@@ -1,18 +1,18 @@
 ---
 name: optimize
-description: Diagnoses and fixes Cowork slowness. Trigger when the user says "/optimize", "Cowork is slow", "speed up Cowork", "every prompt takes forever", or "Start Up takes too long".
+description: Diagnoses and fixes Claude desktop slowness. Trigger when the user says "/optimize", "Claude desktop is slow", "speed up Claude desktop", "every prompt takes forever", or "Start Up takes too long".
 ---
 
-# /optimize — Speed up a slow Cowork
+# /optimize — Speed up a slow Claude session
 
-You diagnose what's making the user's Cowork slow per prompt, propose fixes, wait for "yes", then apply them. Everything is reversible via `rollback`.
+You diagnose what's making the user's Claude desktop slow per prompt, propose fixes, wait for "yes", then apply them. Everything is reversible via `rollback`.
 
-The two things that slow Cowork down per prompt:
+The two things that slow Claude session down per prompt:
 
 1. **Pre-v0.9 handbook directive.** The old `claude.md` template (≤ v0.8.x) contained a line telling Claude to *"read every file in `about-me/` before responding to my first message."* Claude follows this literally on every turn, doing 5–7 file reads before answering. Removing it kills 90% of the "Start Up" latency.
 2. **Bloated `about-me/memory.md`.** Append-only with no rotation. After months of daily use it grows to 5,000+ tokens, all of which get loaded by skills that read recent context.
 
-This skill fixes both. Evergreen — students can run it any time their Cowork starts feeling slow.
+This skill fixes both. Evergreen — students can run it any time their Claude desktop starts feeling slow.
 
 ---
 
@@ -31,7 +31,7 @@ Check for these signals:
 - **Memory overflow?** Count `### YYYY-MM-DD` entries in `about-me/memory.md`. If >30 → flag `MEMORY_OVERFLOW = <count>`. Also flag if the oldest entry is more than 30 days old.
 - **memory-log.md exists?** Check if `about-me/memory-log.md` exists. If not and overflow detected → it'll be created during fix.
 
-If neither flag is set → tell the user: *"Your Cowork setup looks healthy. Handbook is clean and memory is at <N> entries (under 30). Nothing for me to optimize right now. If Cowork still feels slow, it might be a network issue or an MCP connector handshake — not the workspace."* End cleanly.
+If neither flag is set → tell the user: *"Your Claude desktop setup looks healthy. Handbook is clean and memory is at <N> entries (under 30). Nothing for me to optimize right now. If Claude desktop still feels slow, it might be a network issue or an MCP connector handshake — not the workspace."* End cleanly.
 
 If at least one flag is set → continue to Step 2.
 
@@ -91,7 +91,7 @@ Save the result to workspace `claude.md` (overwrites the old one).
 
 ### Step 5 — GUIDED PASTE (only if `OLD_HANDBOOK = true`)
 
-Cowork doesn't let plugins write Global Instructions directly. The user has to paste it. Show them the new handbook as a single copy-friendly code block:
+Claude desktop doesn't let plugins write Global Instructions directly. The user has to paste it. Show them the new handbook as a single copy-friendly code block:
 
 > "I've rewritten your handbook to remove the per-turn re-read directive. Your answers (name, tone, priorities, etc.) are preserved.
 >
@@ -102,7 +102,7 @@ Cowork doesn't let plugins write Global Instructions directly. The user has to p
 > ```
 >
 > Then:
-> 1. Open **Cowork → Settings → Cowork → Global instructions**.
+> 1. Find **Global instructions** in Claude settings.
 > 2. Click Edit. **Select all the existing text and replace it** with what you just copied.
 > 3. Click Save.
 >
@@ -147,7 +147,7 @@ Append a single entry to `about-me/memory.md` (then re-check the 30-entry cap; i
 - **Files touched:** claude.md (handbook), about-me/memory.md, about-me/memory-log.md (if created/extended).
 - **Decisions I made:** [List which fixes were applied: handbook rewrite, memory archive of N entries, or both.]
 - **Open loops:** None.
-- **Next time, do:** Send a quick test prompt to confirm Cowork feels fast again.
+- **Next time, do:** Send a quick test prompt to confirm Claude desktop feels fast again.
 ```
 
 Then say:
@@ -169,7 +169,7 @@ If at any point after Step 3 the user types `rollback`:
 1. Restore workspace `claude.md` from the most recent `_aibos/backups/claude-md-pre-optimize-*.md`.
 2. Restore `about-me/memory.md` from the most recent `_aibos/backups/memory-pre-optimize-*.md`.
 3. If a `memory-log.md` was created during this run (didn't exist before), delete the entries that were just added — or, if `memory-log.md` was created from scratch by this run only, delete the file.
-4. Tell the user: *"Rolled back. Your `claude.md` and `memory.md` are back to how they were 5 minutes ago. Note: you'll still need to manually paste the old handbook back into Cowork Settings → Global instructions — I can't write Global Instructions directly."*
+4. Tell the user: *"Rolled back. Your `claude.md` and `memory.md` are back to how they were 5 minutes ago. Note: you'll still need to manually paste the old handbook back into Claude desktop Settings → Global instructions — I can't write Global Instructions directly."*
 
 If they want to do that, show them the contents of the restored `claude.md` as a copy-friendly code block.
 
@@ -183,7 +183,7 @@ If they want to do that, show them the contents of the restored `claude.md` as a
 
 **The new handbook would still be over 350 tokens after migration** (because the user wrote multi-paragraph answers in `## How to work with me`). Don't truncate their content. Tell them the new handbook is fine but their tone description is unusually long, and offer to help them trim it.
 
-**User types `done` in Step 5 but Cowork is still showing the old handbook in Settings** (they forgot to actually paste, or pasted in the wrong field). The user can't tell us this directly. Trust their `done` — they'll discover the issue when they test in Step 8. If they say "it's still slow," ask them to re-confirm they pasted into **Cowork → Settings → Cowork → Global instructions** specifically.
+**User types `done` in Step 5 but Claude desktop is still showing the old handbook in Settings** (they forgot to actually paste, or pasted in the wrong field). The user can't tell us this directly. Trust their `done` — they'll discover the issue when they test in Step 8. If they say "it's still slow," ask them to re-confirm they pasted into **Claude settings → Global instructions** specifically.
 
 **Plugin update hasn't been applied yet** (user is on v0.8 plugin but running an old `/optimize` from an even-older copy somehow). Not really possible since this skill ships with v0.9, but if the user reports the skill is missing — tell them to run `/plugin update cowork-ai-os` first.
 

@@ -27,9 +27,9 @@ Claude appends one entry per working session, newest at the bottom, using this s
 
 ### 2026-04-15 — Set up Core Setup handbook and About Me files
 
-- **What we worked on:** Installed Claude Co-Work, wrote the handbook, and built all four About Me files via the interview.
+- **What we worked on:** Installed the Claude desktop app, wrote the handbook, and built all four About Me files via the interview.
 - **Files touched:** `claude.md` (handbook), `about-me/about-me.md`, `about-me/business-brain.md`, `about-me/writing-rules.md`, `about-me/memory.md`.
-- **Decisions I made:** Workspace folder lives at `~/Claude Cowork/`. Primary ICP is solo coaches at $5K–$30K/month. Default tone is "direct, warm-but-sharp".
+- **Decisions I made:** Workspace folder lives at `~/Personal AIOS/`. Primary ICP is solo coaches at $5K–$30K/month. Default tone is "direct, warm-but-sharp".
 - **Open loops:** Writing-rules.md samples are only 2 so far — should add a third next session.
 - **Next time, do:** Connect Gmail and Calendar (Project 01 Lesson 4).
 

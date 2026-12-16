@@ -1,6 +1,6 @@
 # Phase 9 — Verify (integrated test + baseline audit)
 
-**What this phase does:** Runs an integrated 6-step test that exercises every part of Cowork AI OS at once. Generates the baseline 4 C's audit score. Recommends the next plugin to install. Marks install complete.
+**What this phase does:** Runs an integrated 6-step test that exercises every part of Personal AIOS at once. Generates the baseline 4 C's audit score. Recommends the next plugin to install. Marks install complete.
 
 **Time:** 15–20 minutes
 **Output:** `outputs/ai-os-verification/YYYY-MM-DD-test.md`, `about-me/audit-log.md` (entry 1), updated state.md (`install_complete: true`)
@@ -31,7 +31,7 @@ Show the summary. Ask: **"Does this sound like you? Type yes / no."** If no, the
 
 Ask the user:
 
-> "Quick check: open Cowork → Settings → Skills. Are these four toggled ON?
+> "Quick check: open Claude desktop → Settings → Skills. Are these four toggled ON?
 > - Skill Creator
 > - docx
 > - pptx
@@ -76,7 +76,7 @@ Now invoke `/audit` (the audit skill). Read `reference/4-cs-framework.md` for th
 Score the user 0–100 across:
 - **Context (0–25):** based on richness of about-me/ files
 - **Connections (0–25):** how many of the 7 buckets are reachable
-- **Capabilities (0–25):** Cowork AI OS skills installed (will be 7/7 if install went clean)
+- **Capabilities (0–25):** Personal AIOS skills installed (will be 7/7 if install went clean)
 - **Cadence (0–25):** scheduled tasks running (should be 2 — morning brief and tune-up)
 
 Append a baseline entry to `about-me/audit-log.md` using the format from `templates/audit-log.md`. Trigger field: "onboard."
@@ -96,7 +96,7 @@ Say:
 > "Most people in your role install **[plugin name]** next. It covers **[what it covers]**. Want me to walk you through installing it now (5 minutes), or save that for next session? Type **install now** or **save for next time**."
 
 If `install now`, walk them through:
-1. Cowork → Customize → Browse plugins
+1. Claude desktop → Customize → Browse plugins
 2. Find the plugin name
 3. Click Install
 4. Follow the plugin's own install steps
@@ -116,12 +116,12 @@ Update `_aibos/state.md`:
 Append to memory.md:
 
 ```
-### YYYY-MM-DD — Cowork AI OS install complete
+### YYYY-MM-DD — Personal AIOS install complete
 
 - **What we worked on:** Finished the 9-phase install. Ran the integrated verification test. Generated baseline 4 C's audit.
 - **Files touched:** outputs/ai-os-verification/, about-me/audit-log.md (entry 1), _aibos/state.md (install_complete: true).
 - **Baseline score:** <X>/100. Biggest gap: <gap>.
-- **Decisions I made:** Next plugin to install: <plugin>. Computer awake strategy: <strategy>.
+- **Decisions I made:** Next plugin to install: <plugin>. Run environment and fallback: <verified details>.
 - **Open loops:** <list any phase that had warnings, e.g. "writing-rules.md only has 2 samples — should add a 3rd">
 - **Next time, do:** Wait for the morning brief to fire tomorrow at <time>. Friday's tune-up will be the first real one.
 ```
@@ -132,9 +132,9 @@ Say:
 
 > "Your AI business operating system is live.
 > 
-> Tomorrow morning at **[time]**, you'll get your first morning brief in `outputs/daily-brief/`. **[Day and time]**, the first weekly tune-up fires — that's where Cowork AI OS starts evolving on its own.
+> Tomorrow morning at **[time]**, you'll get your first morning brief in `outputs/daily-brief/`. **[Day and time]**, the first weekly tune-up fires — that's where Personal AIOS starts evolving on its own.
 > 
-> Try this right now if you want: open a fresh Cowork task and type **'morning brief'** to manually trigger today's. Or just close everything and go live your day. Cowork AI OS will be here when you come back.
+> Try this right now if you want: open a fresh Claude desktop task and type **'morning brief'** to manually trigger today's. Or just close everything and go live your day. Personal AIOS will be here when you come back.
 > 
 > One last thing: I left an open loop in your memory file — **[loop, e.g. 'writing-rules.md only has 2 samples']**. Friday's tune-up will probably surface that. Type **continue** if there's anything else, or just close this session. You're done."
 

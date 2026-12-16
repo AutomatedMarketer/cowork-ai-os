@@ -1,8 +1,8 @@
-# The 4 Cs Framework — Cowork AI OS Audit Rubric
+# The 4 Cs Framework — Personal AIOS Audit Rubric
 
 This is the scoring rubric for `/audit`, `/tune-up` Gate 2, and Phase 9 of onboarding.
 
-Score the user's Cowork AI OS on a **0–100 scale**. 25 points per C.
+Score the user's Personal AIOS on a **0–100 scale**. 25 points per C.
 
 ---
 
@@ -59,12 +59,12 @@ Capabilities measure the breadth of skills and plugins installed and actually us
 
 | Score | What it means |
 |---|---|
-| 0–8 | Only used `/onboard`. No other Cowork AI OS skills have been run. |
-| 9–16 | Cowork AI OS skills used regularly (at least `/morning-brief`, `/voice-writer`, or `/audit` run at least once). No additional Anthropic role plugins installed. |
-| 17–22 | Cowork AI OS skills + at least 1–2 Anthropic role plugins installed (e.g., productivity, marketing, sales). AND at least 1 custom skill built via `/add-skill`. |
+| 0–8 | Only used `/onboard`. No other Personal AIOS skills have been run. |
+| 9–16 | Personal AIOS skills used regularly (at least `/morning-brief`, `/voice-writer`, or `/audit` run at least once). No additional Anthropic role plugins installed. |
+| 17–22 | Personal AIOS skills + at least 1–2 Anthropic role plugins installed (e.g., productivity, marketing, sales). AND at least 1 custom skill built via `/add-skill`. |
 | 23–25 | Everything above, PLUS custom skills are refined on a regular cadence (at least one revision or new skill built in the last 30 days, per `memory.md`). |
 
-**What counts as "Cowork AI OS skills":**
+**What counts as "Personal AIOS skills":**
 - `/morning-brief`
 - `/voice-writer`
 - `/audit`
@@ -90,7 +90,7 @@ Cadence is what separates an AI OS from a chatbot. The morning brief should fire
 | 0–8 | No scheduled tasks. Everything only runs when the user manually triggers it. |
 | 9–16 | Morning brief is scheduled and firing. Nothing else. |
 | 17–22 | Morning brief + weekly tune-up both scheduled and firing. At least one other custom recurring routine exists. |
-| 23–25 | Multiple routines firing reliably. AND the user has a "computer awake" strategy in place so scheduled tasks don't miss (always-on machine, or they've accepted the wake-and-run tradeoff). |
+| 23–25 | Multiple routines firing reliably. The user has verified where tasks run and how missed runs are handled. |
 
 **Scoring tips:**
 - "Firing" means the user confirms it ran at least once as scheduled — not just that it was set up.

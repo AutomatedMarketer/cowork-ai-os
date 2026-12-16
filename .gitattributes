@@ -5,3 +5,7 @@
 *.py text eol=lf
 *.yml text eol=lf
 *.yaml text eol=lf
+/Claude/** text eol=lf
+/ChatGPT/** text eol=lf
+/downloads/*.zip binary
+/package_editions.py text eol=lf

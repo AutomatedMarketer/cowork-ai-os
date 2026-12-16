@@ -16,11 +16,11 @@
 
 ---
 
-## Step 1 — Set up the Cowork scheduled task
+## Step 1 — Set up the Claude desktop scheduled task
 
 Walk user through:
 
-1. Open Cowork → Scheduled Tasks (gear icon → Schedule)
+1. Open Claude desktop → Scheduled Tasks (gear icon → Schedule)
 2. Click **New Task**
 3. Configure:
    - **Name:** `Daily Brief`
@@ -28,12 +28,12 @@ Walk user through:
    - **Schedule:** [user's "When the brief fires" time from prefs]
    - **Days:** [user's days from prefs]
    - **Timezone:** [user's local timezone]
-   - **Notify:** On (so it pops in Cowork window)
+   - **Notify:** On (so it pops in Claude desktop window)
 4. Save
 
 Have user verify the task shows up in the Scheduled Tasks list with the next-fire time displayed.
 
-If next-fire time is wrong (showing 7 AM PT when in CT), check the timezone setting. Cowork honors the explicit timezone, not your computer's local time — set it explicitly.
+If next-fire time is wrong (showing 7 AM PT when in CT), check the timezone setting. Claude desktop honors the explicit timezone, not your computer's local time — set it explicitly.
 
 ---
 
@@ -136,7 +136,7 @@ scheduled task: true
 
 Before marking Phase 6 complete:
 
-- [ ] Scheduled task is live in Cowork with correct time, days, timezone
+- [ ] Scheduled task is live in Claude desktop with correct time, days, timezone
 - [ ] Next-fire timestamp showing in Scheduled Tasks list
 - [ ] `projects/daily-brief/memory.md` has the calibration table seeded
 - [ ] User understands the HIT/MISS/EXTRA ritual

@@ -63,7 +63,7 @@ If Q4 is empty (no platform sections filled in), return an empty section with th
 
 ### Step 2 — Detect which platforms have connectors live
 
-For each platform with rules in Q4, check whether the corresponding MCP connector is available in this Cowork session:
+For each platform with rules in Q4, check whether the corresponding MCP connector is available in this Claude session:
 
 - **Slack rules present?** → check for Slack tools availability
 - **Discord rules present?** → check for Discord tools availability
@@ -200,6 +200,6 @@ If a new MCP connector ships (e.g., WhatsApp, Signal, IRC, Matrix), add a new pl
 
 1. The MCP exposes read-only tools (channel listing, message reading, user lookup)
 2. The user's Q4 has rules for that platform
-3. The connector is authenticated in their Cowork session
+3. The connector is authenticated in their Claude desktop session
 
 No code change to this skill needed — the section format is platform-agnostic. The platform name flows through the `[Platform]` tag in the output.

@@ -1,35 +1,16 @@
-# Cowork AI OS — your AI operating system inside Claude Cowork
+# Personal AIOS • Optional Claude desktop plugin
 
-> *Most AI templates ship 30 skills you can't relate to. Cowork AI OS ships 7 skills every business needs, and teaches you to build the next 30 yourself — for your business, in your voice, on your terms.*
-
-**Built by Nuno Tavares · Automated Marketer · Leverage School**
-
----
-
-## What this is
-
-Cowork AI OS is a Claude Cowork plugin. It turns Cowork into your AI business operating system in about 90 minutes. After install, your AI teammate:
-
-- **Knows who you are** — what you sell, who you serve, how you talk
-- **Reads your tools safely** — email, calendar, plus whatever else you connect
-- **Drafts in your voice** — with a built-in anti-AI kill list so nothing sounds generic
-- **Writes you a daily brief** — every morning, on a timer
-- **Improves itself every week** — one specific change per Friday, with your approval
-- **Teaches you to build your own skills** — for the parts of your business no one else's plugin covers
-
-That's the foundation. From there, you layer Anthropic's role plugins (productivity, sales, marketing, etc.) and your own custom skills on top.
-
----
+For the separate Claude and ChatGPT prompt downloads, open the [main guide](../README.md). These instructions apply only to the existing desktop plugin. Keep the original plugin identifier for updates and existing installations.
 
 ## Install (about 10 minutes)
 
 **Full step-by-step guide with screenshots: [docs/install/INSTALL.md](docs/install/INSTALL.md).** Start there if this is your first plugin.
 
-The short version, inside Claude Desktop on the **Cowork** tab:
+In the Claude desktop app, open your project workspace.
 
-1. Pick a folder: **Work in a project ▾ → Choose a different folder** → select your `Claude Cowork` folder.
+1. Pick a folder: **Work in a project ▾ → Choose a different folder** → select your `Personal AIOS` folder.
 2. **Customize** → **+** next to *Personal plugins* → **Create plugin ▸ Add marketplace** → paste `AutomatedMarketer/cowork-ai-os` → **Sync**.
-3. In the **Directory** window: **Personal** tab → **cowork-ai-os** → click **+** on the card. You'll see *"Cowork ai os is installed and ready to use."*
+3. In the **Directory** window: **Personal** tab → **cowork-ai-os** → click **+** on the card. Check that the plugin is enabled.
 4. Back on **New task**: set **Ask before acting**, pick **Sonnet**, and type:
 
 ```
@@ -37,6 +18,10 @@ start onboarding
 ```
 
 ---
+
+## Existing ZIP installation
+
+For a Mac or Windows setup that uses the older plugin uploader, download the [v0.10.3 plugin ZIP](https://github.com/AutomatedMarketer/cowork-ai-os/releases/download/v0.10.3/cowork-ai-os.zip). If your desktop app offers plugin uploads, choose the intact plugin ZIP, confirm that it is enabled and type `start onboarding`. The separate chat downloads on the homepage are for reading and extracting.
 
 ## What's bundled
 
@@ -50,8 +35,8 @@ start onboarding
 | `/tune-up` | "weekly tune-up" | The 5-gate self-improvement loop |
 | `/morning-brief` | "morning brief" | Calendar + inbox + priorities, every morning |
 | `/voice-writer` | "write this in my voice" | Drafts anything using `writing-rules.md` |
-| `/add-skill` | "build me a new skill" | Hands off to Cowork's Skill Creator with a spec |
-| `/optimize` | "Cowork is slow" | Diagnoses workspace bloat (old handbook directive, memory overflow) and fixes it. Use any time per-prompt latency creeps up. **v0.9.** |
+| `/add-skill` | "build me a new skill" | Hands off to Claude desktop's Skill Creator with a spec |
+| `/optimize` | "Claude desktop is slow" | Diagnoses workspace bloat (old handbook directive, memory overflow) and fixes it. Use any time per-prompt latency creeps up. **v0.9.** |
 | `/browse-skills` | "what skills should I install" | Reads your business-brain, recommends 3 community plugins with reasoning + install. **New in v0.10.** |
 | `/browse-connectors` | "what connectors do I need" | Identifies empty buckets, recommends MCP connectors with safe permission defaults. **New in v0.10.** |
 
@@ -63,7 +48,7 @@ Plus 7 templates (handbook, about-me, business-brain, writing-rules, memory, con
 
 ## First run (30–90 minutes)
 
-In Cowork, type `start onboarding`.
+In Claude desktop, type `start onboarding`.
 
 You'll go through 9 phases, conversationally:
 
@@ -73,15 +58,15 @@ You'll go through 9 phases, conversationally:
 4. **Voice + memory files** — how you write + session log (~20 min)
 5. **Gmail + Calendar connectors** — safe permissions (~15 min)
 6. **Folder system** — workspace structure (~5 min)
-7. **Skills tour + plugin install** — turn on the four built-in Cowork skills Cowork AI OS depends on (Skill Creator, docx, pptx, canvas design), then see every Cowork AI OS skill with a tiny demo (~20 min)
+7. **Skills tour + plugin install** — turn on the four built-in Claude desktop skills Personal AIOS depends on (Skill Creator, docx, pptx, canvas design), then see every Personal AIOS skill with a tiny demo (~20 min)
 8. **Daily brief on a schedule** — morning brief + weekly tune-up (~15 min)
 9. **Integrated verification + upkeep** — end-to-end test + baseline audit (~15 min)
 
 You can pause anytime. Resume by saying "continue onboarding."
 
-### Built-in Cowork skills you'll be turning ON during Phase 7
+### Built-in Claude desktop skills you'll be turning ON during Phase 7
 
-These ship with Cowork but are OFF by default. Cowork AI OS turns them on in Phase 5 of `/onboard`:
+These ship with Claude desktop but are OFF by default. Personal AIOS turns them on in Phase 5 of `/onboard`:
 
 - **Skill Creator** — required. `/add-skill` hands off to it.
 - **docx** — for proper Word document outputs.
@@ -92,7 +77,7 @@ These ship with Cowork but are OFF by default. Cowork AI OS turns them on in Pha
 
 ## After onboarding
 
-You're done. Cowork AI OS will:
+You're done. Personal AIOS will:
 
 - Generate your morning brief every morning at the time you picked
 - Run the weekly tune-up every week at the time you picked, walking you through one specific improvement
@@ -100,13 +85,13 @@ You're done. Cowork AI OS will:
 - Load your identity files (`about-me/`) **on demand** — skills that need them read them when they fire, not on every prompt (v0.9)
 - Recommend new community skills and MCP connectors over time, personalized to your business (v0.10 — run `/browse-skills` and `/browse-connectors` any time)
 
-Look at `about-me/audit-log.md` once a month to watch your score climb. If Cowork ever starts feeling slow on startup, type `/optimize` and follow the prompts.
+Look at `about-me/audit-log.md` once a month to watch your score climb. If Claude desktop ever starts feeling slow on startup, type `/optimize` and follow the prompts.
 
 ---
 
-## What's NOT in Cowork AI OS (and where to get it)
+## What's NOT in Personal AIOS (and where to get it)
 
-Cowork AI OS is the foundation. It does NOT include:
+Personal AIOS is the foundation. It does NOT include:
 
 - Sales workflows → install Anthropic's `sales` plugin
 - Marketing workflows → `marketing` plugin
@@ -115,13 +100,13 @@ Cowork AI OS is the foundation. It does NOT include:
 - Design workflows → `design` plugin
 - Legal, finance, data, etc. → see Anthropic's plugin marketplace
 
-For workflows specific to *your* business that no plugin covers — your client onboarding, your specific lead qualification, your weekly internal report — use `/add-skill` to build it yourself with Cowork's Skill Creator.
+For workflows specific to *your* business that no plugin covers — your client onboarding, your specific lead qualification, your weekly internal report — use `/add-skill` to build it yourself with Claude desktop's Skill Creator.
 
 ---
 
 ## Updates
 
-When a new version ships, type in Cowork:
+When a new version ships, type in Claude desktop:
 
 ```
 /plugin update cowork-ai-os
@@ -139,4 +124,4 @@ MIT — see `LICENSE`.
 
 ## Support
 
-This is an early release. Issues, suggestions, weird behavior — file at `github.com/automatedmarketer/cowork-ai-os/issues` or DM `@imnunotavares`.
+This is an early release. Issues, suggestions, weird behavior — file at `github.com/automatedmarketer/cowork-ai-os/issues`.

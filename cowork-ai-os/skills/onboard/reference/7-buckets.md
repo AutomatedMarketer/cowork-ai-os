@@ -1,6 +1,6 @@
 # The 7 Connector Buckets
 
-Every business uses tools that fall into one of 7 categories. Claude connects to these through Cowork connectors. The goal of Phase 5 is to map what the user actually uses in each bucket — then enable the two must-haves (Calendar + Comms/Gmail) and note which other buckets are empty so the user can fill them over time.
+Every business uses tools that fall into one of 7 categories. Claude connects to these through Claude desktop connectors. The goal of Phase 5 is to map what the user actually uses in each bucket — then enable the two must-haves (Calendar + Comms/Gmail) and note which other buckets are empty so the user can fill them over time.
 
 ---
 

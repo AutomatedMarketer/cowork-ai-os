@@ -1,9 +1,9 @@
 # Phase 1 — Handbook (Global Instructions)
 
-**What this phase does:** Walks the user through pasting a personalized handbook into Cowork's Global Instructions setting, so Claude has it loaded for every session.
+**What this phase does:** Walks the user through pasting a personalized handbook into Claude desktop's Global Instructions setting, so Claude has it loaded for every session.
 
 **Time:** 10–15 minutes
-**Output:** Global Instructions saved in Cowork settings + a backup `claude.md` at workspace root
+**Output:** Global Instructions saved in Claude desktop settings + a backup `claude.md` at workspace root
 
 ---
 
@@ -11,7 +11,7 @@
 
 Say:
 
-> "Phase 1 of 9: the handbook. This is the rulebook Claude reads at the start of every Cowork session. It tells Claude how to talk to you, what never to do, and what you care about most. Takes about 10 minutes. Ready? Type **go** to start."
+> "Phase 1 of 9: the handbook. This is the rulebook Claude reads at the start of every Claude desktop session. It tells Claude how to talk to you, what never to do, and what you care about most. Takes about 10 minutes. Ready? Type **go** to start."
 
 Wait for `go`.
 
@@ -41,7 +41,7 @@ Iterate until they approve.
 
 When approved:
 
-1. Tell the user: **"Open Cowork → Settings → Cowork → Global instructions → Edit. Select all the existing text and replace it with what I just gave you. Click Save. Tell me when that's done."**
+1. Tell the user: **"Open Claude settings → Global instructions → Edit. Select all the existing text and replace it with what I just gave you. Click Save. Tell me when that's done."**
 2. Wait for confirmation.
 3. Then say: **"Now I'll save a backup copy in your workspace at `claude.md` so you have it for reference."**
 4. Write the same content to the user's workspace as `claude.md`.
@@ -50,11 +50,11 @@ When approved:
 
 Tell the user:
 
-> "Open a brand new task in Cowork. Type: **'Summarize how I want you to work with me.'** It should answer using the actual content from your handbook, not generic AI talk."
+> "Open a brand new task in Claude desktop. Type: **'Summarize how I want you to work with me.'** It should answer using the actual content from your handbook, not generic AI talk."
 
 Wait for them to confirm the test passed. If it didn't:
 
-- Ask them to paste what Cowork said back.
+- Ask them to paste what Claude desktop said back.
 - If it sounds generic, tell them to check that the handbook actually saved in Settings (sometimes it doesn't on the first try).
 
 ## Step 6 — Log and advance
@@ -64,7 +64,7 @@ Append to `about-me/memory.md`:
 ```
 ### YYYY-MM-DD — Phase 1 complete: handbook saved
 - **What we worked on:** Wrote and saved the Global Instructions handbook.
-- **Files touched:** Settings → Cowork → Global instructions, claude.md (workspace backup)
+- **Files touched:** Claude settings → Global instructions, claude.md (workspace backup)
 - **Decisions I made:** Tone: <quote>. Hard nos: <quote>. Safety rules: <quote>.
 - **Open loops:** None for this phase.
 - **Next time, do:** Phase 2 (about-me/).

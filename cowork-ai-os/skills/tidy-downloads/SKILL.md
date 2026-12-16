@@ -186,7 +186,7 @@ When invoked by a scheduled task (e.g. weekly Friday tidy):
 - **Action required:** Review the plan and reply with APPROVE / REJECT / EDIT to execute.
 ```
 
-The user will return on their own time, open Co-Work, see the PLAN WAITING entry, and complete Steps 8–10 manually.
+The user will return on their own time, open Claude desktop, see the PLAN WAITING entry, and complete Steps 8–10 manually.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: browse-connectors
-description: Recommends MCP connectors to add to Claude Cowork based on the user's business and empty tool buckets. Trigger when the user says "/browse-connectors", "what connectors do I need", "recommend MCPs", or "what should I plug into Cowork".
+description: Recommends MCP connectors to add to Claude desktop based on the user's business and empty tool buckets. Trigger when the user says "/browse-connectors", "what connectors do I need", "recommend MCPs", or "what should I plug into Claude desktop".
 ---
 
 # /browse-connectors — Recommend the right MCP connectors for this user's stack
@@ -66,7 +66,7 @@ Don't recommend connectors in numerical order. Rank by:
 Open `references/connectors-catalog.md`. For each bucket you're recommending, read the entries and pick the one(s) that match the user's existing tools (from business-brain).
 
 If the user uses a tool that's in the catalog → recommend it.
-If the user uses a tool that's NOT in the catalog → flag it: *"You mentioned [Tool X] but it's not in my catalog. Two options: (a) check Cowork → Settings → Customize → Add connector — search for [Tool X]; (b) if no MCP exists, build a custom skill via `/add-skill`."*
+If the user uses a tool that's NOT in the catalog → flag it: *"You mentioned [Tool X] but it's not in my catalog. Two options: (a) check Claude desktop → Settings → Customize → Add connector — search for [Tool X]; (b) if no MCP exists, build a custom skill via `/add-skill`."*
 If the user doesn't have a preference → recommend the most common option per bucket.
 
 ### Step 4 — Show 1–3 recommendations
@@ -81,7 +81,7 @@ Format:
 **Why this fills your biggest gap:** [1 sentence — concrete to their business]
 **What you unlock:** [Concrete capability — "Lets `/morning-brief` add a 'what's at risk today' section pulling overdue tasks from your tracker." Be specific about WHICH skill gets better.]
 **Add it:**
-1. In Cowork: **Settings → Customize → Add connector**
+1. In Claude desktop: **Settings → Customize → Add connector**
 2. Search for **[exact name]**. Click the tile.
 3. Sign in via OAuth.
 4. **Permission defaults** (set these — don't leave defaults wide open):
@@ -106,7 +106,7 @@ After the recommendations:
 ### Step 5 — If user picks a number
 
 Walk through:
-1. Open Cowork → Settings → Customize → Add connector.
+1. Open Claude desktop → Settings → Customize → Add connector.
 2. Search for the connector name. Click Connect.
 3. OAuth flow.
 4. Set the permission defaults (read above). Walk through this carefully — defaults are usually wider than safe.
@@ -136,7 +136,7 @@ Move to the next-highest-leverage empty bucket. Repeat Step 4.
 
 1. **Never recommend a write-capable connector set to "Act without asking."** Always recommend "Ask before acting" for writes, "Blocked" for destructive. Reads are fine on "Act without asking" because they're not risky.
 2. **Never recommend connecting a third-party connector to send email or post to social.** Email send stays BLOCKED via Gmail's own permission. Social posts require approval. These are non-negotiable per `connections.md` and the v0.9 handbook.
-3. **Never connect anything from inside this skill.** You walk the user through doing it — they click the buttons. This is Cowork's safety model.
+3. **Never connect anything from inside this skill.** You walk the user through doing it — they click the buttons. This is Claude desktop's safety model.
 
 ## Edge cases
 
@@ -144,7 +144,7 @@ Move to the next-highest-leverage empty bucket. Repeat Step 4.
 
 **All 7 buckets filled.** Celebrate! Then: *"Your bucket coverage is complete. The next leverage move isn't a new connector — it's making sure the connectors you have are running with safe permissions. Want me to invoke `/audit` to review?"*
 
-**User asks for a connector not in the catalog.** Don't invent install instructions. Say: *"[Tool] isn't in my catalog. Best path: in Cowork, Settings → Customize → Add connector — search for it there. The official Anthropic marketplace covers way more than what I've verified."*
+**User asks for a connector not in the catalog.** Don't invent install instructions. Say: *"[Tool] isn't in my catalog. Best path: in Claude desktop, Settings → Customize → Add connector — search for it there. The official Anthropic marketplace covers way more than what I've verified."*
 
 **Catalog entry conflicts with user's stated tools.** Defer to the user. If business-brain says they hate Slack, don't recommend Slack even if Comms is empty. Try Discord or Telegram instead.
 
@@ -153,7 +153,7 @@ Move to the next-highest-leverage empty bucket. Repeat Step 4.
 ## What this skill does NOT do
 
 - It does not browse the live MCP registry. The catalog is a bundled snapshot.
-- It does not configure connectors. The user does that via Cowork's UI.
+- It does not configure connectors. The user does that via Claude desktop's UI.
 - It does not handle plugins/skills — that's `/browse-skills`. Connectors ≠ skills.
 
 If the user asks for a skill (not a connector), redirect: *"That sounds like a skill, not a connector — different beast. Type `/browse-skills` for that."*

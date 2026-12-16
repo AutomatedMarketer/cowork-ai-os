@@ -114,7 +114,7 @@ The user won't be at the computer. So:
 - Append the memory entry.
 - Stop.
 
-When the user opens Cowork later, they can find the brief at `outputs/daily-brief/YYYY-MM-DD-brief.md`. Some users like to ask "summarize today's brief" — that should work because the brief is in their workspace and gets read by the SessionStart hook.
+When the user opens Claude desktop later, they can find the brief at `outputs/daily-brief/YYYY-MM-DD-brief.md`. Some users like to ask "summarize today's brief" — that should work because the brief is in their workspace and gets read by the SessionStart hook.
 
 ## When this fires interactively
 

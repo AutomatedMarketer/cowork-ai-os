@@ -49,7 +49,7 @@ mkdir -p "$RELEASE_DIR"
 # Build the zip
 # IMPORTANT: zip from INSIDE the plugin dir so the archive has plugin contents at the
 # zip root (`.claude-plugin/plugin.json` at root, no nested `cowork-ai-os/` folder).
-# Cowork's "Customize → Browse plugins → upload" flow expects this flat layout —
+# Claude desktop's "Customize → Browse plugins → upload" flow expects this flat layout —
 # v0.5.2 shipped this way and worked. Nesting under `cowork-ai-os/` breaks Mac install.
 cd "$PLUGIN_DIR"
 

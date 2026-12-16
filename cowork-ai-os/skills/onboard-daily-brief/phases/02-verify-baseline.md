@@ -18,7 +18,7 @@
 
 ## Step 1 — Run morning-brief
 
-Have the user invoke `/morning-brief` in their Cowork window.
+Have the user invoke `/morning-brief` in their Claude desktop window.
 
 The brief at this stage will contain (existing P01 structure):
 
@@ -108,7 +108,7 @@ If `about-me/memory.md` got an entry from your test runs, the existing logging w
 
 Before marking Phase 2 complete:
 
-- [ ] `/morning-brief` ran successfully (no errors in Cowork window)
+- [ ] `/morning-brief` ran successfully (no errors in Claude desktop window)
 - [ ] Brief file exists at `outputs/daily-brief/<today>-brief.md`
 - [ ] Priority line is one sentence and references a highlight
 - [ ] Calendar section shows today's actual meetings

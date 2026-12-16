@@ -1,6 +1,6 @@
 # Connectors
 
-Cowork AI OS is **tool-agnostic by category**. It describes workflows by the *kind* of tool, not specific products. The user's `connections.md` (built during /onboard Phase 3) maps their actual tools to these categories.
+Personal AIOS is **tool-agnostic by category**. It describes workflows by the *kind* of tool, not specific products. The user's `connections.md` (built during /onboard Phase 3) maps their actual tools to these categories.
 
 This convention matches Anthropic's open-source plugins (productivity, sales, marketing, etc.) — any MCP server in a category works.
 
@@ -8,7 +8,7 @@ This convention matches Anthropic's open-source plugins (productivity, sales, ma
 
 ## Required for full functionality
 
-These two are enabled during `/onboard` Phase 3. Cowork AI OS works without them, but the morning brief becomes much weaker.
+These two are enabled during `/onboard` Phase 3. Personal AIOS works without them, but the morning brief becomes much weaker.
 
 ### Email
 - **Default:** Gmail (Google Workspace OAuth)
@@ -54,7 +54,7 @@ These map to the 7 buckets. None required. Each one unlocks specific capabilitie
 
 ## How to add a new connector
 
-In Cowork:
+In Claude desktop:
 1. **Settings → Connectors → Add connector**
 2. Search for the tool. Click the tile. Click **Connect**.
 3. Sign in via OAuth.

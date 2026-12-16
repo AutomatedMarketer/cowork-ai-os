@@ -109,7 +109,7 @@ The existing morning-brief skill (v0.6.0) reads `projects/daily-brief/brief-pref
 | 3 |  Add Team Comms | brief-source-comms | 15 min | 50% |
 | 4 | Add Tasks (today.md) | morning-brief Tasks section | 15 min | 67% |
 | 5 | Tighten Draft Rules | Q8 sharper than P01 default | 15 min | 83% |
-| 6 | Schedule + Calibrate | Cowork scheduled task | 25 min | 100% |
+| 6 | Schedule + Calibrate | Claude desktop scheduled task | 25 min | 100% |
 
 Total: ~115 min. Lesson docs add 10 min reading per concept, optional.
 

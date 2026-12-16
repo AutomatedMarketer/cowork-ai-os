@@ -1,0 +1,37 @@
+Personal AIOS • Claude and Claude Code
+
+1. Using Claude
+Extract this ZIP. Open Prompts and copy the entire first text file into a new Claude conversation. Add the example below or your own task. The numbered prompts work separately. For a new conversation, supply only the relevant approved context again.
+
+2. Using Claude Code
+Use a new test project. Copy the entire Claude Code/personal-aios folder into .claude/skills/ so the file is .claude/skills/personal-aios/SKILL.md. Keep any references beside the skill. If the destination exists, compare before merging. Start a new session and ask for Personal AIOS by name. Do not paste every prompt or upload the outer ZIP as a plugin.
+
+3. Copy the blank Workspace folder into your private project next to the hidden skills directory. Keep one copy per client. For chat, use these files as local worksheets. Fill it as you go. Save the checkpoint in Progress.md. To resume, paste prompt 01 and the checkpoint. Keep personal details out of shared repos.
+
+Try this with fictional data
+
+Start onboarding. Ask one question at a time. I run a fictional bakery called Lake Street Bread. I want short, direct email drafts, with no exclamation marks. My notes say Saturday pickup starts at 9 am. The closing time is unknown.
+
+After setup, try 03 Write in my voice. Ask for a pickup reminder. Check that 9 am is present, no closing time was invented and the draft was never sent. Then use 06 Weekly tune-up on a correction.
+
+Prompt index
+
+01  Start or resume the nine phases
+02  Morning brief
+03  Write in my voice
+04  Audit the setup
+05  Save a correction as a skill
+06  Weekly tune-up
+07  Review messages for the brief
+08  Map available connections
+09  Choose a skill
+10  Choose the next improvement
+11  Set up the daily brief
+12  Set up filing rules
+13  Preview a file tidy
+14  Trim working context
+15  Monday content plan
+16  Friday sales report
+
+Official Claude Code skill guide
+https://code.claude.com/docs/en/skills

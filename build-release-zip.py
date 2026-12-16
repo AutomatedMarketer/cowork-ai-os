@@ -3,7 +3,7 @@
 
 Reads VERSION from cowork-ai-os/.claude-plugin/plugin.json.
 Produces FLAT zip layout (.claude-plugin/plugin.json at zip root, no nested
-wrapper directory) — required for Mac install via Cowork's
+wrapper directory) — required for Mac install via Claude desktop's
 Customize ==> Browse plugins ==> upload flow.
 
 Defensive excludes:

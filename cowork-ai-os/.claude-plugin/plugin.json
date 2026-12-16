@@ -1,7 +1,7 @@
 {
   "name": "cowork-ai-os",
   "version": "0.10.3",
-  "description": "AI operating system for Claude Cowork. 9-phase onboarding wizard, daily brief, voice writer, audit, tune-up, browse-skills, browse-connectors, file organizer. Mac and Windows.",
+  "description": "Personal AIOS for Claude. Optional desktop plugin with nine-phase onboarding, voice writing, daily briefs, file organization and reviews.",
   "author": {
     "name": "Nuno Tavares"
   }

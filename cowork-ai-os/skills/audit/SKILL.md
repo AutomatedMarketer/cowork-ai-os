@@ -1,9 +1,9 @@
 ---
 name: audit
-description: Scores the user AI business operating system on the 4 Cs (Context, Connections, Capabilities, Cadence). Returns a 0-100 score, breakdown by C, and the top 3 leverage gaps. Trigger when the user says check my system, audit my Cowork AI OS, how am I doing, what is my score, or types /audit.
+description: Scores the user AI business operating system on the 4 Cs (Context, Connections, Capabilities, Cadence). Returns a 0-100 score, breakdown by C, and the top 3 leverage gaps. Trigger when the user says check my system, audit my Personal AIOS, how am I doing, what is my score, or types /audit.
 ---
 
-# Audit — Score the Cowork AI OS
+# Audit — Score the Personal AIOS
 
 You score the user's AI business operating system on a 0–100 scale using the 4 C's framework.
 
@@ -24,12 +24,12 @@ You score the user's AI business operating system on a 0–100 scale using the 4
 
 ### Connections (0–25)
 - How many of the 7 buckets in `connections.md` are actually populated (not "none" or empty)?
-- How many connectors are enabled in Cowork? (Ask the user if you can't see Settings.)
+- How many connectors are enabled in Claude desktop? (Ask the user if you can't see Settings.)
 - Are write actions safely on "Ask before acting"?
 - Are there Comms / Tasks / Knowledge connectors, not just Gmail and Calendar?
 
 ### Capabilities (0–25)
-- Are all 7 Cowork AI OS skills installed and functional?
+- Are all 7 Personal AIOS skills installed and functional?
 - Are any role plugins from Anthropic installed (productivity, sales, marketing, etc.)?
 - Are there any custom skills in `skills-tour.md` or visible to Claude?
 - When was the last custom skill built (per memory.md)?
@@ -38,7 +38,7 @@ You score the user's AI business operating system on a 0–100 scale using the 4
 - Is the morning brief scheduled and firing?
 - Is the weekly tune-up scheduled and firing?
 - Are there any other scheduled tasks?
-- Is the user's "computer awake" strategy in place (always-on, or accept-when-wake)?
+- Is the run environment confirmed, including a fallback for missed runs?
 
 ## How to compute the score
 
@@ -59,7 +59,7 @@ Pick the gap by **leverage**, not by lowest score.
 ## Output format
 
 ```markdown
-## Cowork AI OS Audit — YYYY-MM-DD
+## Personal AIOS Audit — YYYY-MM-DD
 
 **Total: X/100** (delta: ±Y from last audit on YYYY-MM-DD)
 
@@ -101,7 +101,7 @@ Be specific, never generic. Don't say "your context is decent" — say "your bus
 
 ## Appendix: The 4 Cs framework (the audit rubric)
 
-Score the user Cowork AI OS on a 0-100 scale. 25 points per C.
+Score the user Personal AIOS on a 0-100 scale. 25 points per C.
 
 ### C1 - Context (0-25)
 How much does Claude know about the user and their business?
@@ -119,9 +119,9 @@ How many of the 7 buckets (Revenue, Customer, Calendar, Comms, Tasks, Meetings, 
 
 ### C3 - Capabilities (0-25)
 How many things can Claude actually do?
-- 0-8: Cowork AI OS only, never run a skill beyond /onboard.
-- 9-16: Cowork AI OS skills used regularly. No additional plugins.
-- 17-22: Cowork AI OS plus 1-2 Anthropic role plugins. 1-2 custom skills built via /add-skill.
+- 0-8: Personal AIOS only, never run a skill beyond /onboard.
+- 9-16: Personal AIOS skills used regularly. No additional plugins.
+- 17-22: Personal AIOS plus 1-2 Anthropic role plugins. 1-2 custom skills built via /add-skill.
 - 23-25: Above plus custom skills get refined every few weeks.
 
 ### C4 - Cadence (0-25)
@@ -129,4 +129,4 @@ How much works on a schedule, vs only when asked?
 - 0-8: No scheduled tasks.
 - 9-16: Morning brief scheduled. Nothing else.
 - 17-22: Morning brief plus weekly tune-up plus at least one custom routine.
-- 23-25: Multiple routines firing reliably. Computer-awake reliability solved.
+- 23-25: Multiple routines firing reliably. Run environment and fallback verified.

@@ -3,7 +3,7 @@
 **What this phase does:** Sets up the two foundational scheduled tasks: morning brief (daily) and weekly tune-up (weekly).
 
 **Time:** 10–15 minutes
-**Output:** 2 entries in Cowork's `/schedule` panel
+**Output:** 2 entries in Claude desktop's `/schedule` panel
 
 ---
 
@@ -11,7 +11,7 @@
 
 Say:
 
-> "Phase 8 of 9: cadence. We're setting up two automatic routines. The first runs every morning. The second runs once a week and is the engine that keeps Cowork AI OS evolving. About 10–15 minutes. Ready? Type **go**."
+> "Phase 8 of 9: cadence. We're setting up two automatic routines. The first runs every morning. The second runs once a week and is the engine that keeps Personal AIOS evolving. About 10–15 minutes. Ready? Type **go**."
 
 Wait for `go`.
 
@@ -23,7 +23,7 @@ Read the user's userConfig values from the manifest install:
 
 Show them:
 
-> "When you installed Cowork AI OS, you said:
+> "When you installed Personal AIOS, you said:
 > - Morning brief at: **[time]**
 > - Weekly tune-up: **[day and time]**
 > 
@@ -66,7 +66,7 @@ Tell the user:
 
 > "First: the morning brief. Here's what to do.
 > 
-> 1. In Cowork, click **Schedule** in the left sidebar (sometimes labeled 'Scheduled').
+> 1. In Claude desktop, click **Schedule** in the left sidebar (sometimes labeled 'Scheduled').
 > 2. Click **+ New task**.
 > 3. Fill in:
 >    - **Name:** Morning brief
@@ -101,7 +101,7 @@ Wait. If anything is off, troubleshoot. Common issues:
 
 Tell the user:
 
-> "Second: the weekly tune-up. This is the engine that keeps Cowork AI OS evolving. Same flow as the morning brief.
+> "Second: the weekly tune-up. This is the engine that keeps Personal AIOS evolving. Same flow as the morning brief.
 > 
 > 1. Schedule → + New task
 > 2. Fill in:
@@ -126,30 +126,19 @@ Tell the user:
 
 Run /tune-up. Walk Gate 1 (pulse) and Gate 2 (score) with them. For Gate 3, since this is install day, propose nothing — just demo the format. For Gate 4 and 5, skip — they'll fire next Friday for real.
 
-## Step 7 — Important reality check on scheduled tasks
+## Step 7 — Verify the routine
 
-Tell the user:
-
-> "One thing to know: Cowork scheduled tasks fire **only when Claude Desktop is open and your computer is awake**. They don't run on the cloud (Claude Code does, but Cowork doesn't).
-> 
-> Two strategies:
-> 
-> 1. **Leave Claude Desktop running overnight.** Most people do this — the app uses minimal resources. Set Claude Desktop to launch at startup so it's always there.
-> 2. **Accept that the brief fires when you wake up.** If your laptop sleeps, the brief generates as soon as you open it in the morning.
-> 
-> Which works for you? Type **always on** or **fires when I wake up**."
-
-Note their preference in connections.md.
+Ask which environment runs the task and what happens if its inputs are unavailable. Record only confirmed behavior. Check a test result with the user before relying on future runs. If the scheduler is unavailable or the user prefers to run manually, give them the prompt and a manual checklist. Never mark an untested or manual routine as scheduled.
 
 ## Step 8 — Log and advance
 
-Append to memory.md:
+Use this example only for verified runs. For unconfirmed items, record the actual status and next test. Append to memory.md:
 
 ```
 ### YYYY-MM-DD — Phase 8 complete: scheduled tasks set up
 - **What we worked on:** Created morning brief and weekly tune-up scheduled tasks. Test-fired both.
-- **Files touched:** Cowork → Schedule panel (2 entries), outputs/daily-brief/ (first brief), about-me/audit-log.md (baseline).
-- **Decisions I made:** Morning brief at <time>. Tune-up <day and time>. Computer awake strategy: <choice>.
+- **Files touched:** Claude desktop → Schedule panel (2 entries), outputs/daily-brief/ (first brief), about-me/audit-log.md (baseline).
+- **Decisions I made:** Morning brief at <time>. Tune-up <day and time>. Run environment and fallback: <verified details>.
 - **Open loops:** Tune-up will fire for real this <day>. Watch the email arrive.
 - **Next time, do:** Phase 9 (verify).
 ```
@@ -160,4 +149,4 @@ Update state.md.
 
 Say:
 
-> "Phase 8 done. Cowork AI OS is now running on a schedule. Last phase: an integrated test that exercises everything you've built, then I generate your baseline 4 C's score. About 15 minutes. Continue?"
+> "Phase 8 done. Personal AIOS is now running on a schedule. Last phase: an integrated test that exercises everything you've built, then I generate your baseline 4 C's score. About 15 minutes. Continue?"

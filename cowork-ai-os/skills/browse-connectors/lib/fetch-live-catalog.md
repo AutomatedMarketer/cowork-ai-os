@@ -1,10 +1,10 @@
 # Live-fetch helper for /browse-connectors
 
-> Used by `/browse-connectors` to get the CURRENT list of Cowork-compatible connectors from Anthropic's public directory, instead of relying on the bundled snapshot which goes stale.
+> Used by `/browse-connectors` to get the CURRENT list of desktop-compatible connectors from Anthropic's public directory, instead of relying on the bundled snapshot which goes stale.
 
 ## Source
 
-**`https://claude.com/connectors`** — Anthropic's official Cowork Connectors directory. Public (no login required). HTML page with connector cards. ~200+ connectors as of May 2026, refreshed weekly. Verified fetchable on 2026-05-14.
+**`https://claude.com/connectors`** — Anthropic's official Claude desktop Connectors directory. Public (no login required). HTML page with connector cards. ~200+ connectors as of May 2026, refreshed weekly. Verified fetchable on 2026-05-14.
 
 Individual connector detail pages also public:
 - `https://claude.com/connectors/<slug>` — e.g. `/connectors/notion`, `/connectors/google-drive`, `/connectors/netdocuments`

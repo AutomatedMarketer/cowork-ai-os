@@ -10,7 +10,7 @@
 
 > *"Phase 4 turns the tidy into a habit. Three things go on the calendar:*
 >
-> *1. Weekly scheduled tidy. Default: Friday 5pm. Fires the SCAN + PLAN phase only. Writes a plan to your projects folder. Notifies you. You open Co-Work whenever (Monday morning works), read the plan, approve, execution happens then.*
+> *1. Weekly scheduled tidy. Default: Friday 5pm. Fires the SCAN + PLAN phase only. Writes a plan to your projects folder. Notifies you. You open Claude desktop whenever (Monday morning works), read the plan, approve, execution happens then.*
 >
 > *2. Monthly `_review/` audit. First of each month at 8am. Reads your projects folder, reports how many tidies ran, counts files in `_review/`, flags anything older than 30 days, suggests pattern-based skill updates.*
 >
@@ -32,7 +32,7 @@ Ask:
 > *- Monday morning (plan 7am, approve 9am with coffee)*
 > *- Wednesday midday (mid-week cleanup if Downloads fills fast)*
 >
-> *Whatever day/time, the approval window should land in a time you reliably open Co-Work. What works for you?"*
+> *Whatever day/time, the approval window should land in a time you reliably open Claude desktop. What works for you?"*
 
 Capture day + time.
 
@@ -68,7 +68,7 @@ Ask:
 >
 > *C1. Email yourself a draft. Subject: 'Weekly tidy plan ready — [date]'. Body: link to the plan file. **DRAFT only — never sent automatically.** Same rule as the morning brief.*
 >
-> *C2. Co-Work startup nudge. When you next open Co-Work after the plan fires, the startup sequence reads `memory.md`, finds 'PLAN WAITING' entries, and surfaces them. No nag, just visibility.*
+> *C2. Claude desktop startup nudge. When you next open Claude desktop after the plan fires, the startup sequence reads `memory.md`, finds 'PLAN WAITING' entries, and surfaces them. No nag, just visibility.*
 >
 > *C1, C2, both, or neither?"*
 
@@ -120,7 +120,7 @@ If any test fails:
 
 ## Step G — Verify the schedule is persistent
 
-Ask the user to open Co-Work → Settings → Scheduled Tasks. They should see two tasks:
+Ask the user to open Claude desktop → Settings → Scheduled Tasks. They should see two tasks:
 
 - `Weekly Tidy — [day] [time]` with a next-run timestamp matching their choice
 - `Monthly Tidy Review — 1st of month 8am` with next-run on the 1st of next month

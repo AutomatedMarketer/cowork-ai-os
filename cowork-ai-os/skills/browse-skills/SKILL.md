@@ -1,11 +1,11 @@
 ---
 name: browse-skills
-description: Recommends community plugins and skills for Claude Cowork based on the user's business and goals. Trigger when the user says "/browse-skills", "what skills should I install", "what plugins do I need", or "what else can Cowork do".
+description: Recommends community plugins and skills for Claude desktop based on the user's business and goals. Trigger when the user says "/browse-skills", "what skills should I install", "what plugins do I need", or "what else can Claude desktop do".
 ---
 
 # /browse-skills — Recommend the right skills + plugins for this user's business
 
-You read the user's identity and business context, then recommend **3 specific community plugins or skills** they should install in Claude Cowork next. Each recommendation has a reason tied to their business, an install command, and a concrete first-week use case.
+You read the user's identity and business context, then recommend **3 specific community plugins or skills** they should install in Claude desktop next. Each recommendation has a reason tied to their business, an install command, and a concrete first-week use case.
 
 **This is a recommender, not a search engine.** You don't list everything — you pick the 3 highest-leverage moves for *this specific user*. Quality over quantity.
 
@@ -83,9 +83,9 @@ Then close with:
 ### Step 5 — If user picks a number
 
 Walk them through:
-1. **Open Cowork.** Confirm they're in Cowork (not Code).
+1. **Open Claude desktop.** Confirm they're in Claude desktop (not Code).
 2. **Type the marketplace command** you showed.
-3. **Wait for confirmation.** Cowork shows a green checkmark when install is done.
+3. **Wait for confirmation.** Claude desktop shows a green checkmark when install is done.
 4. **First-use test.** Have them type one prompt that exercises the new skill, drawn from the "first-week use case" above. Confirm it works.
 5. **Log it.** Append to `about-me/memory.md`:
    ```
@@ -110,7 +110,7 @@ Hand off to `/add-skill`:
 
 ## Important behaviours
 
-- **This is Claude Cowork**, not Claude Code. Install commands use Cowork's plugin marketplace. If a skill is Code-only (CLI hooks, local MCP, etc.), flag that in the catalog and DON'T recommend it. The catalog entries are filtered for Cowork compatibility.
+- **This is Claude desktop**, not Claude Code. Install commands use Claude desktop's plugin marketplace. If a skill is Code-only (CLI hooks, local MCP, etc.), flag that in the catalog and DON'T recommend it. The catalog entries are filtered for Claude desktop compatibility.
 - **Stay current with the catalog.** If a catalog entry has `last_verified` older than 6 months, mention that to the user: *"This entry is from [date] — the plugin may have changed. Worth confirming the marketplace listing matches before installing."*
 - **Don't over-recommend.** 3 picks. Not 5, not 10. The user can ask for more if they want.
 - **Respect their stack.** If they already use ClickUp (per `connections.md`), don't recommend Asana. The catalog has alternatives but stick to what fits their existing tools.
@@ -122,7 +122,7 @@ Hand off to `/add-skill`:
 
 **User's business is unusual / doesn't fit a bucket.** Pick the closest bucket. Be transparent: *"You're more niche than the catalog's buckets — closest fit is `Creator / content business` because you ship a weekly product. Recommendations below apply, but if any feel off, we'll try a different bucket."*
 
-**User asks for skills in a category not in the catalog.** Don't invent. Say: *"Nothing in my catalog covers [their request]. Two options: (a) Cowork's Customize → Browse plugins might have it — search there. (b) `/add-skill` lets us build a custom one."*
+**User asks for skills in a category not in the catalog.** Don't invent. Say: *"Nothing in my catalog covers [their request]. Two options: (a) Claude desktop's Customize → Browse plugins might have it — search there. (b) `/add-skill` lets us build a custom one."*
 
 **User already has all the universal picks installed.** Skip universals, recommend niche skills. Note: *"You've already got the universal picks — productivity, Skill Creator, etc. — so these are the deeper specializations next."*
 
@@ -130,7 +130,7 @@ Hand off to `/add-skill`:
 
 ## What this skill does NOT do
 
-- It does not browse the live marketplace. The catalog is a bundled snapshot, refreshed each plugin release. To find the absolute latest, the user uses Cowork → Settings → Customize → Browse plugins.
+- It does not browse the live marketplace. The catalog is a bundled snapshot, refreshed each plugin release. To find the absolute latest, the user uses Claude desktop → Settings → Customize → Browse plugins.
 - It does not install anything automatically. The user runs the install commands themselves.
 - It does not handle MCP **connectors** (Slack, Stripe, etc.) — that's `/browse-connectors`. Skills/plugins ≠ connectors.
 

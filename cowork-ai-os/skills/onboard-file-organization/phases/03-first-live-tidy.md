@@ -91,7 +91,7 @@ Once the user gives an approval instruction:
 
 For each approved row, MOVE the file to the new path. Verify the move by reading the destination path. If a move fails (lock, permission, collision), log the failure and continue with remaining rows. Do NOT retry aggressively.
 
-Permission prompts: on the first real run, expect Allow prompts per move (depending on Co-Work settings). Don't tell the user to flip on "Always Allow" — the prompts are the trust model working.
+Permission prompts: on the first real run, expect Allow prompts per move (depending on Claude desktop settings). Don't tell the user to flip on "Always Allow" — the prompts are the trust model working.
 
 ---
 

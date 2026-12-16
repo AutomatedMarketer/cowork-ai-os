@@ -1,6 +1,6 @@
 # Phase 7 — Skills Tour
 
-**What this phase does:** First, turns on the four built-in Anthropic skills Cowork AI OS depends on (Skill Creator, docx, pptx, canvas design). Then shows the user every Cowork AI OS skill with a tiny live demo. Plants the seed for `/add-skill` as the bridge to building their own.
+**What this phase does:** First, turns on the four built-in Anthropic skills Personal AIOS depends on (Skill Creator, docx, pptx, canvas design). Then shows the user every Personal AIOS skill with a tiny live demo. Plants the seed for `/add-skill` as the bridge to building their own.
 
 **Time:** 20 minutes
 **Output:** Built-in skills enabled in Settings, `about-me/skills-tour.md` log of what was demoed
@@ -11,7 +11,7 @@
 
 Say:
 
-> "Phase 7 of 9: skills tour. Two parts. First, we turn on four built-in Cowork skills that Cowork AI OS needs to do its job. Then I'll show you each Cowork AI OS skill with a quick demo. About 20 minutes. Ready? Type **go**."
+> "Phase 7 of 9: skills tour. Two parts. First, we turn on four built-in Claude desktop skills that Personal AIOS needs to do its job. Then I'll show you each Personal AIOS skill with a quick demo. About 20 minutes. Ready? Type **go**."
 
 Wait for `go`.
 
@@ -19,18 +19,18 @@ Wait for `go`.
 
 ## Step 2 — Enable the four built-in Anthropic skills
 
-These ship with Cowork but are OFF by default. Cowork AI OS needs them ON.
+These ship with Claude desktop but are OFF by default. Personal AIOS needs them ON.
 
 Tell the user:
 
-> "Open Cowork → **Settings** → **Skills**. You'll see a list of built-in skills with toggles. Turn ON these four (and only these four for now):
+> "Open Claude desktop → **Settings** → **Skills**. You'll see a list of built-in skills with toggles. Turn ON these four (and only these four for now):
 > 
 > - **Skill Creator** — required. /add-skill hands off to this when you build new custom skills. Without it, /add-skill won't work.
 > - **docx** — for when you ask me to draft a proper Word document.
 > - **pptx** — for when you ask me to build a slide deck.
 > - **canvas design** — for visual outputs (posters, infographics, diagrams).
 > 
-> Leave the others OFF for now (xlsx, pdf, algorithmic art, etc.). You can turn them on later if you need them — they each consume context, and Cowork AI OS doesn't need them to work.
+> Leave the others OFF for now (xlsx, pdf, algorithmic art, etc.). You can turn them on later if you need them — they each consume context, and Personal AIOS doesn't need them to work.
 > 
 > Tell me when those four are toggled ON."
 
@@ -39,7 +39,7 @@ Wait for confirmation.
 If they ask "why these four specifically?" — explain:
 
 - Skill Creator is the carpenter for `/add-skill`. Mandatory.
-- docx and pptx are how Cowork produces real .docx and .pptx files instead of just markdown. Most business deliverables need them.
+- docx and pptx are how Claude desktop produces real .docx and .pptx files instead of just markdown. Most business deliverables need them.
 - Canvas design is for any visual work — it's lighter than algorithmic art and covers the common cases.
 
 ---
@@ -48,20 +48,20 @@ If they ask "why these four specifically?" — explain:
 
 Tell the user:
 
-> "Quick verify on Skill Creator since the rest of Cowork AI OS depends on it. Type this in your current task: **'List the skills I can see right now.'** Skill Creator should appear in the list."
+> "Quick verify on Skill Creator since the rest of Personal AIOS depends on it. Type this in your current task: **'List the skills I can see right now.'** Skill Creator should appear in the list."
 
 If it does NOT appear:
 - Walk them through Settings → Skills again.
-- Common issue: the toggle didn't save. Have them refresh / restart Cowork.
+- Common issue: the toggle didn't save. Have them refresh / restart Claude desktop.
 - If still failing, note in `_aibos/state.md` as `skill_creator_pending: true` so /add-skill knows to re-check later.
 
-If it does appear: tell them "Good — that's the foundation. Now the Cowork AI OS tour."
+If it does appear: tell them "Good — that's the foundation. Now the Personal AIOS tour."
 
 ---
 
-## Step 4 — Tour each Cowork AI OS skill
+## Step 4 — Tour each Personal AIOS skill
 
-Now that Cowork's built-ins are ready, walk the 7 Cowork AI OS skills.
+Now that Claude desktop's built-ins are ready, walk the 7 Personal AIOS skills.
 
 For each of the 7 below, do this pattern:
 
@@ -86,7 +86,7 @@ Say:
 
 > "**/audit** — also works if you say **check my system**.
 > 
-> Scores your Cowork AI OS on the 4 C's (Context, Connections, Capabilities, Cadence) and tells you the top 3 gaps. We'll run it for real in phase 7. Demo: I'll show you what the output looks like."
+> Scores your Personal AIOS on the 4 C's (Context, Connections, Capabilities, Cadence) and tells you the top 3 gaps. We'll run it for real in phase 7. Demo: I'll show you what the output looks like."
 
 Show a sample audit output (use the example from `templates/audit-log.md`). Don't actually run the audit yet — that's phase 7.
 
@@ -108,7 +108,7 @@ Say:
 
 > "**/tune-up** — also works if you say **weekly tune-up**.
 > 
-> This is the one I'm most excited about. It runs once a week — automatically, on a timer — and walks you through ONE specific improvement to your operating system. Could be: build a new skill, refine an existing one, add a connector, update your business-brain. Six months from now, that's 24 improvements. Your Cowork AI OS will look completely different. We'll set up the schedule in phase 6. No demo needed yet."
+> This is the one I'm most excited about. It runs once a week — automatically, on a timer — and walks you through ONE specific improvement to your operating system. Could be: build a new skill, refine an existing one, add a connector, update your business-brain. Six months from now, that's 24 improvements. Your Personal AIOS will look completely different. We'll set up the schedule in phase 6. No demo needed yet."
 
 Move on.
 
@@ -138,9 +138,9 @@ Say:
 
 > "**/add-skill** — also works if you say **build me a new skill**.
 > 
-> This is the bridge to making Cowork AI OS personal. Anthropic's role plugins (productivity, sales, marketing) cover most generic work. But the parts of YOUR business that nobody else's plugin will cover — your specific client onboarding, your specific lead qualification, your specific weekly report — that's what /add-skill is for. It hands off to Cowork's built-in Skill Creator and walks you through building a skill specific to your workflow. We won't build one today, but plant a flag — this is what /tune-up will use later when it suggests 'build a new skill for X.'
+> This is the bridge to making Personal AIOS personal. Anthropic's role plugins (productivity, sales, marketing) cover most generic work. But the parts of YOUR business that nobody else's plugin will cover — your specific client onboarding, your specific lead qualification, your specific weekly report — that's what /add-skill is for. It hands off to Claude desktop's built-in Skill Creator and walks you through building a skill specific to your workflow. We won't build one today, but plant a flag — this is what /tune-up will use later when it suggests 'build a new skill for X.'
 >
-> Want to see what a finished custom skill looks like? Look at `samples/community-agent-sample.md` in the Cowork AI OS plugin folder — it's a real example of a community engagement skill that runs daily, drafts replies in your voice, and rotates strategic posts. That's the kind of thing /add-skill builds with you."
+> Want to see what a finished custom skill looks like? Look at `samples/community-agent-sample.md` in the Personal AIOS plugin folder — it's a real example of a community engagement skill that runs daily, drafts replies in your voice, and rotates strategic posts. That's the kind of thing /add-skill builds with you."
 
 Move on.
 
@@ -148,9 +148,9 @@ Move on.
 
 Say:
 
-> "**/optimize** — also works if you say **Cowork is slow** or **speed up Cowork**.
+> "**/optimize** — also works if you say **Claude desktop is slow** or **speed up Claude desktop**.
 >
-> This is your maintenance skill. If Cowork ever feels slow on startup (more than a couple of seconds before responses begin), run /optimize. It diagnoses two common causes (bloated handbook, oversized memory file), shows you what it'd fix, and only makes changes after you say yes. Always has a `rollback` option. You shouldn't need it often — but it's there. No demo needed; it's a fix-when-broken skill."
+> This is your maintenance skill. If Claude desktop ever feels slow on startup (more than a couple of seconds before responses begin), run /optimize. It diagnoses two common causes (bloated handbook, oversized memory file), shows you what it'd fix, and only makes changes after you say yes. Always has a `rollback` option. You shouldn't need it often — but it's there. No demo needed; it's a fix-when-broken skill."
 
 Move on.
 
@@ -209,15 +209,15 @@ If business-brain is thin (most fields empty or generic), skip Step 4.5 entirely
 Write to `about-me/skills-tour.md`:
 
 ```markdown
-# Cowork AI OS Skills Tour — completed YYYY-MM-DD
+# Personal AIOS Skills Tour — completed YYYY-MM-DD
 
-## Built-in Cowork skills enabled (Settings → Skills)
+## Built-in Claude desktop skills enabled (Settings → Skills)
 - ✅ Skill Creator — mandatory, /add-skill depends on it
 - ✅ docx — for Word documents
 - ✅ pptx — for slide decks
 - ✅ canvas design — for visual outputs
 
-## Cowork AI OS skills bundled (slash + plain English aliases)
+## Personal AIOS skills bundled (slash + plain English aliases)
 
 | Slash | Plain English | What it does |
 |---|---|---|
@@ -228,7 +228,7 @@ Write to `about-me/skills-tour.md`:
 | /morning-brief | "morning brief" | Daily brief from inbox + calendar |
 | /voice-writer | "write this in my voice" | Drafts in your voice with anti-AI pass |
 | /add-skill | "build me a new skill" | Hand off to Skill Creator |
-| /optimize | "Cowork is slow" | Diagnose + fix per-prompt slowdown; archive overflowed memory |
+| /optimize | "Claude desktop is slow" | Diagnose + fix per-prompt slowdown; archive overflowed memory |
 | /browse-skills | "what skills should I install" | Recommend community plugins for your business |
 | /browse-connectors | "what connectors do I need" | Recommend MCP connectors to fill bucket gaps |
 
@@ -240,8 +240,8 @@ You don't have to memorize these. Saying the plain English version works just as
 Append to memory.md:
 
 ```
-### YYYY-MM-DD — Phase 7 complete: built-ins enabled, Cowork AI OS skills toured
-- **What we worked on:** Enabled Skill Creator, docx, pptx, canvas design. Demoed all 7 Cowork AI OS skills.
+### YYYY-MM-DD — Phase 7 complete: built-ins enabled, Personal AIOS skills toured
+- **What we worked on:** Enabled Skill Creator, docx, pptx, canvas design. Demoed all 7 Personal AIOS skills.
 - **Files touched:** about-me/skills-tour.md, Settings → Skills (4 toggles).
 - **Open loops:** None.
 - **Next time, do:** Phase 8 (cadence — set up scheduled tasks).
@@ -253,4 +253,4 @@ Update state.md.
 
 Say:
 
-> "Phase 7 done. Cowork now has the right built-ins on, and you've seen what Cowork AI OS can do. Phase 8 sets up the two scheduled tasks — your morning brief, and your weekly tune-up. About 10 minutes. Continue?"
+> "Phase 7 done. Claude desktop now has the right built-ins on, and you've seen what Personal AIOS can do. Phase 8 sets up the two scheduled tasks — your morning brief, and your weekly tune-up. About 10 minutes. Continue?"

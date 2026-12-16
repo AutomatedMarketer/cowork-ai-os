@@ -3,12 +3,12 @@
   "owner": {
     "name": "Nuno Tavares"
   },
-  "description": "AI operating system for Claude Cowork. Onboarding wizard, daily brief, voice writer, audit, file organization, weekly self-improvement, and /optimize speed-fix. Live-fetches Anthropic's Connectors + Plugin/Skill directories so recommendations never go stale.",
+  "description": "Personal AIOS for Claude. Optional desktop plugin with nine-phase onboarding, voice writing, daily briefs, file organization and reviews.",
   "plugins": [
     {
       "name": "cowork-ai-os",
       "source": "./cowork-ai-os",
-      "description": "Turn Claude Cowork into your AI business operating system. v0.10.2 adds live-fetch — /browse-skills and /browse-connectors now pull recommendations directly from Anthropic's public Connectors directory and Plugin/Skill marketplaces, so they never go stale. /tune-up surfaces what's new since your last run. Plus onboarding, daily brief, voice writer, audit, weekly self-improvement, plan-then-approve file organization, and /optimize speed-fix."
+      "description": "Personal AIOS for Claude. Optional desktop plugin with nine-phase onboarding, voice writing, daily briefs, file organization and reviews."
     }
   ]
 }

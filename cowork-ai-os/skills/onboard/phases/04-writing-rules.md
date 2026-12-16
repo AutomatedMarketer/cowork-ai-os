@@ -57,7 +57,7 @@ Tell the user:
 
 Tell the user:
 
-> "Quick sanity check. Open a fresh Cowork task. Type: **'Summarize what you know about me, my business, and how I write — in 3 sentences.'**
+> "Quick sanity check. Open a fresh Claude desktop task. Type: **'Summarize what you know about me, my business, and how I write — in 3 sentences.'**
 >
 > The answer should be specific and use your actual words from these four files. If it sounds generic or wrong, the about-me/ files might be in the wrong place or empty. Tell me what you see."
 

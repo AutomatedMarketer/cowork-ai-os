@@ -1,11 +1,11 @@
 ---
 name: tune-up
-description: Runs a weekly self-improvement loop across 5 approval-gated steps. Makes ONE change per week to the user's Cowork AI OS. Trigger when the user says "/tune-up", "weekly tune-up", "tune up", or "improve my system".
+description: Runs a weekly self-improvement loop across 5 approval-gated steps. Makes ONE change per week to the user's Personal AIOS. Trigger when the user says "/tune-up", "weekly tune-up", "tune up", or "improve my system".
 ---
 
 # Tune-Up — The Weekly Self-Improvement Loop
 
-You walk the user through 5 gates that audit their Cowork AI OS and make ONE specific improvement. This is the engine that keeps Cowork AI OS evolving.
+You walk the user through 5 gates that audit their Personal AIOS and make ONE specific improvement. This is the engine that keeps Personal AIOS evolving.
 
 **Critical rule:** ONE change per week. Not three. Not five. ONE. Compound interest, not overwhelm.
 
@@ -115,7 +115,7 @@ Anthropic adds 5-20 new connectors per week. Without this check, /tune-up only p
 ### Forms — pick the one that fits the gap
 
 ### (a) Update an existing **custom** skill
-The user's own skills, built via `/add-skill`. NOT Cowork AI OS's bundled skills — those are read-only and update only when the Cowork AI OS plugin updates. Show before/after diff of the SKILL.md or referenced file.
+The user's own skills, built via `/add-skill`. NOT Personal AIOS's bundled skills — those are read-only and update only when the Personal AIOS plugin updates. Show before/after diff of the SKILL.md or referenced file.
 
 ### (b) Build a new skill
 Format a spec for the skill. Hand off to `/add-skill` (which checks Skill Creator is enabled, then drives the construction). The spec should include:
@@ -129,7 +129,7 @@ Format a spec for the skill. Hand off to `/add-skill` (which checks Skill Creato
 Name the connector and what it unlocks. Walk through enabling it.
 
 ### (d) Refine a context file
-Show before/after diff of an `about-me/` file (about-me.md, business-brain.md, writing-rules.md, connections.md). This is also where you go when Cowork AI OS itself needs better context — refine the user's own files, not Cowork AI OS's bundled files.
+Show before/after diff of an `about-me/` file (about-me.md, business-brain.md, writing-rules.md, connections.md). This is also where you go when Personal AIOS itself needs better context — refine the user's own files, not Personal AIOS's bundled files.
 
 Say:
 
@@ -200,7 +200,7 @@ Tell the user:
 
 > "Tune-up done. Score: **X/100**. This week we **[summary of action]**.
 > 
-> Next Friday's tune-up will probably look at **[your prediction]**. Until then, Cowork AI OS keeps running. Have a good week."
+> Next Friday's tune-up will probably look at **[your prediction]**. Until then, Personal AIOS keeps running. Have a good week."
 
 That's it. End cleanly.
 
@@ -224,15 +224,15 @@ Don't be alarmed. Tune-up isn't failing — sometimes context/files drift, or th
 
 Politely refuse. Say: "One change per tune-up is the design. Six months of one change a week is 24 improvements compounding. Trying to do five at once usually means none of them stick. Pick the most important — the rest will come around in future tune-ups."
 
-**User asks "can you update Cowork AI OS itself — like the /audit skill or /onboard?":**
+**User asks "can you update Personal AIOS itself — like the /audit skill or /onboard?":**
 
-No. Cowork AI OS's bundled skills (`/onboard`, `/audit`, `/level-up`, `/tune-up`, `/morning-brief`, `/voice-writer`, `/add-skill`) are read-only — they live in `~/.claude/plugins/` and update only when the Cowork AI OS plugin itself updates from `/plugin update cowork-ai-os`.
+No. Personal AIOS's bundled skills (`/onboard`, `/audit`, `/level-up`, `/tune-up`, `/morning-brief`, `/voice-writer`, `/add-skill`) are read-only — they live in `~/.claude/plugins/` and update only when the Personal AIOS plugin itself updates from `/plugin update cowork-ai-os`.
 
-If something about Cowork AI OS feels off, the right channel is:
+If something about Personal AIOS feels off, the right channel is:
 
 1. Note it in `about-me/memory.md` with `ai-os-feedback:` tag
 2. The user reports it at `github.com/automatedmarketer/cowork-ai-os/issues`
-3. It gets fixed in the next Cowork AI OS release
+3. It gets fixed in the next Personal AIOS release
 
 What `/tune-up` CAN modify: the user's own about-me/ files, their custom skills (built via `/add-skill`), their connectors, their scheduled tasks. Plenty of room there.
 
@@ -241,7 +241,7 @@ What `/tune-up` CAN modify: the user's own about-me/ files, their custom skills 
 
 ## Appendix: The 4 Cs framework (the audit rubric)
 
-Score the user Cowork AI OS on a 0-100 scale. 25 points per C.
+Score the user Personal AIOS on a 0-100 scale. 25 points per C.
 
 ### C1 - Context (0-25)
 How much does Claude know about the user and their business?
@@ -259,9 +259,9 @@ How many of the 7 buckets (Revenue, Customer, Calendar, Comms, Tasks, Meetings, 
 
 ### C3 - Capabilities (0-25)
 How many things can Claude actually do?
-- 0-8: Cowork AI OS only, never run a skill beyond /onboard.
-- 9-16: Cowork AI OS skills used regularly. No additional plugins.
-- 17-22: Cowork AI OS plus 1-2 Anthropic role plugins. 1-2 custom skills built via /add-skill.
+- 0-8: Personal AIOS only, never run a skill beyond /onboard.
+- 9-16: Personal AIOS skills used regularly. No additional plugins.
+- 17-22: Personal AIOS plus 1-2 Anthropic role plugins. 1-2 custom skills built via /add-skill.
 - 23-25: Above plus custom skills get refined every few weeks.
 
 ### C4 - Cadence (0-25)
@@ -269,4 +269,4 @@ How much works on a schedule, vs only when asked?
 - 0-8: No scheduled tasks.
 - 9-16: Morning brief scheduled. Nothing else.
 - 17-22: Morning brief plus weekly tune-up plus at least one custom routine.
-- 23-25: Multiple routines firing reliably. Computer-awake reliability solved.
+- 23-25: Multiple routines firing reliably. Run environment and fallback verified.

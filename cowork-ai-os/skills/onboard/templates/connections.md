@@ -1,6 +1,6 @@
 # connections.md — Your Tool Inventory (the 7 buckets)
 
-Lives in `about-me/connections.md`. Cowork AI OS reads this to know which actual tools you use, so it can decide which connectors to suggest, which APIs to research, and how to plan your daily brief.
+Lives in `about-me/connections.md`. Personal AIOS reads this to know which actual tools you use, so it can decide which connectors to suggest, which APIs to research, and how to plan your daily brief.
 
 Updated by `/onboard` Phase 3 and refreshed by `/tune-up` whenever you add or change tools.
 
@@ -40,9 +40,9 @@ These are the seven categories every business has at least *something* in. Fill 
 
 ---
 
-## Connectors I've enabled in Cowork
+## Connectors I've enabled in Claude desktop
 
-Updated as you turn each one on. Cowork shows them at **Settings → Connectors**.
+Updated as you turn each one on. Claude desktop shows them at **Settings → Connectors**.
 
 - ~~e.g. Gmail (read-only writes need approval)
 - ~~e.g. Google Calendar (read-only writes need approval)

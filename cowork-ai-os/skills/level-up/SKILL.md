@@ -1,6 +1,6 @@
 ---
 name: level-up
-description: Finds the single highest-leverage next move for the user's Cowork AI OS setup. Trigger when the user says "/level-up", "what should I improve next", "what's the next step", "what is missing from my setup", or "where should I focus this week".
+description: Finds the single highest-leverage next move for the user's Personal AIOS setup. Trigger when the user says "/level-up", "what should I improve next", "what's the next step", "what is missing from my setup", or "where should I focus this week".
 ---
 
 # Level-Up — Find the Next Leverage Move
@@ -108,7 +108,7 @@ Append to memory.md:
 
 ## Appendix: The 4 Cs framework (the audit rubric)
 
-Score the user Cowork AI OS on a 0-100 scale. 25 points per C.
+Score the user Personal AIOS on a 0-100 scale. 25 points per C.
 
 ### C1 - Context (0-25)
 How much does Claude know about the user and their business?
@@ -126,9 +126,9 @@ How many of the 7 buckets (Revenue, Customer, Calendar, Comms, Tasks, Meetings, 
 
 ### C3 - Capabilities (0-25)
 How many things can Claude actually do?
-- 0-8: Cowork AI OS only, never run a skill beyond /onboard.
-- 9-16: Cowork AI OS skills used regularly. No additional plugins.
-- 17-22: Cowork AI OS plus 1-2 Anthropic role plugins. 1-2 custom skills built via /add-skill.
+- 0-8: Personal AIOS only, never run a skill beyond /onboard.
+- 9-16: Personal AIOS skills used regularly. No additional plugins.
+- 17-22: Personal AIOS plus 1-2 Anthropic role plugins. 1-2 custom skills built via /add-skill.
 - 23-25: Above plus custom skills get refined every few weeks.
 
 ### C4 - Cadence (0-25)
@@ -136,4 +136,4 @@ How much works on a schedule, vs only when asked?
 - 0-8: No scheduled tasks.
 - 9-16: Morning brief scheduled. Nothing else.
 - 17-22: Morning brief plus weekly tune-up plus at least one custom routine.
-- 23-25: Multiple routines firing reliably. Computer-awake reliability solved.
+- 23-25: Multiple routines firing reliably. Run environment and fallback verified.

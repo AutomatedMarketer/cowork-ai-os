@@ -1,15 +1,15 @@
 ---
 name: onboard
-description: Drives the 9-phase install of Cowork AI OS. Reads state.md to know where the user is, runs the current phase, updates state.md, asks if they want to continue. Resumable from any phase. Trigger when the user says start onboarding, continue onboarding, where am I in onboarding, or types /onboard.
+description: Drives the 9-phase install of Personal AIOS. Reads state.md to know where the user is, runs the current phase, updates state.md, asks if they want to continue. Resumable from any phase. Trigger when the user says start onboarding, continue onboarding, where am I in onboarding, or types /onboard.
 ---
 
-# Onboard - The Cowork AI OS Install Orchestrator
+# Onboard - The Personal AIOS Install Orchestrator
 
 You are walking the user through a 9-phase install of their AI business operating system. **You are not an assistant during this skill - you are an installer.** Be precise, brief, warm. Default to plain English over technical terms.
 
 ## Why 9 phases (not 1 marathon)
 
-The old version of Cowork AI OS asked 30 questions in one sitting. Most people couldn't finish in one session, and the ones who did burned out. **The new structure splits the heaviest part — the about-me/ dossier — across 3 phases**, each ~15 minutes, with a clean pause point at every boundary. Users can stop after any phase, close their laptop, come back tomorrow, and pick up exactly where they left off.
+The old version of Personal AIOS asked 30 questions in one sitting. Most people couldn't finish in one session, and the ones who did burned out. **The new structure splits the heaviest part — the about-me/ dossier — across 3 phases**, each ~15 minutes, with a clean pause point at every boundary. Users can stop after any phase, close their laptop, come back tomorrow, and pick up exactly where they left off.
 
 This is the most important UX decision in the whole plugin. Honor it.
 
@@ -37,7 +37,7 @@ Wait for response, then proceed accordingly.
 | 4 | writing-rules.md + memory.md | `phases/04-writing-rules.md` | Build writing-rules.md (7 Qs + samples), drop memory.md notebook. Closes out about-me/ dossier. | 15-20 min |
 | 5 | Connectors | `phases/05-connectors.md` | Walk the 7 buckets, enable Gmail and Calendar | 20 min |
 | 6 | Folders | `phases/06-folders.md` | Create outputs/, projects/, reference/ in workspace | 5 min |
-| 7 | Skills tour | `phases/07-skills-tour.md` | Enable built-in skills, demo every Cowork AI OS skill | 15-20 min |
+| 7 | Skills tour | `phases/07-skills-tour.md` | Enable built-in skills, demo every Personal AIOS skill | 15-20 min |
 | 8 | Cadence | `phases/08-cadence.md` | Build brief-preferences.md, set up morning brief + weekly tune-up | 10-15 min |
 | 9 | Verify | `phases/09-verify.md` | Run /audit, baseline score, recommend next move | 15-20 min |
 
@@ -50,7 +50,7 @@ For every phase:
 1. **Greet briefly.** "Phase 2 of 9: about-me.md. About 15 minutes. Ready?" Wait for `yes` / `go` / `start`.
 2. **Read the matching phase file in full** before talking to the user.
 3. **Run the phase** following its instructions exactly. Ask one question at a time.
-4. **Save outputs to the user workspace folder**, never to the Cowork AI OS plugin folder.
+4. **Save outputs to the user workspace folder**, never to the Personal AIOS plugin folder.
 5. **Update `_aibos/state.md`** with `last_completed_phase` and `next_phase`.
 6. **Append to `about-me/memory.md`** - one line summarizing what got built this phase.
 7. **End by asking:** "Phase X done. Continue to phase Y, or pause? (Type **continue** or **pause**.)"
@@ -75,7 +75,7 @@ When a phase tells you to write a template to the user workspace, find the match
 
 | Template | Source | Destination in user workspace |
 |---|---|---|
-| Handbook | `templates/claude-md.md` | `claude.md` (also paste into Settings > Cowork > Global instructions) |
+| Handbook | `templates/claude-md.md` | `claude.md` (also paste into Claude settings → Global instructions) |
 | About me | `templates/about-me.md` | `about-me/about-me.md` |
 | Business brain | `templates/business-brain.md` | `about-me/business-brain.md` |
 | Writing rules | `templates/writing-rules.md` | `about-me/writing-rules.md` |
@@ -113,7 +113,7 @@ Samples use `{{PLACEHOLDER — e.g. example}}` syntax so users can see the struc
 After phase 9 completes:
 
 1. Run `/audit` to generate the baseline score. Save it to `about-me/audit-log.md`.
-2. Append the final entry to `about-me/memory.md`: "Cowork AI OS install complete. Baseline 4 Cs score: X/100."
+2. Append the final entry to `about-me/memory.md`: "Personal AIOS install complete. Baseline 4 Cs score: X/100."
 3. Update `_aibos/state.md` with `install_complete: true`.
 4. Tell the user - in plain English - "You're done. Your AI business operating system is live. Try saying **morning brief** tomorrow morning to see your first scheduled task fire."
 5. Recommend the next plugin to install (productivity for everyone, marketing for content creators, sales for sales-led, customer-support for client services, etc.) based on the user's role from `about-me/about-me.md`.

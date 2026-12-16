@@ -81,7 +81,7 @@ Detect the user's OS (or ask: *"Are you on Mac or Windows?"*).
 >
 > *1. Download the latest `cowork-ai-os.zip` from https://github.com/automatedmarketer/cowork-ai-os/releases/latest*
 > *2. Settings → Customize → Browse plugins → upload the zip*
-> *3. Open a fresh Cowork task → re-run `/onboard-daily-brief`*
+> *3. Open a fresh Claude desktop task → re-run `/onboard-daily-brief`*
 >
 > *Your `about-me/`, `projects/`, `outputs/`, and `_aibos/` files survive the re-upload."*
 
@@ -116,7 +116,7 @@ This rule was set in P01. We're re-confirming because Project 02 makes drafts sh
 
 ### Step 6 — Scaffold the new P02 folders
 
-Create these in the user's Cowork workspace (don't touch what already exists):
+Create these in the user's Claude desktop workspace (don't touch what already exists):
 
 ```
 projects/daily-brief/archive/        ← may already exist from P01, that's fine

@@ -21,7 +21,7 @@ Tell the user:
 
 > "First, let me confirm I know where your workspace is."
 
-Read the workspace folder Cowork is pointing at. Show its absolute path. Ask:
+Read the workspace folder Claude desktop is pointing at. Show its absolute path. Ask:
 
 > "Is this right? **[path]**. Type **yes** if that's your workspace, or tell me where it should be."
 
@@ -34,7 +34,7 @@ Tell the user:
 > - **outputs/** — every deliverable I create gets saved here, organized by project
 > - **projects/** — per-project briefs, context, and notes
 > - **reference/** — read-only reference material (your style guides, brand docs, etc.)
-> - **_aibos/** — system files for the Cowork AI OS plugin itself (you don't need to touch these)
+> - **_aibos/** — system files for the Personal AIOS plugin itself (you don't need to touch these)
 > 
 > Type **go** to create them."
 
@@ -56,12 +56,12 @@ Generate this block:
 - Filenames use `YYYY-MM-DD-short-descriptive-name.ext` format.
 - `projects/` holds per-project briefs and memory.
 - `reference/` is read-only — don't write to it without explicit permission.
-- `_aibos/` is for Cowork AI OS plugin state only — don't touch unless I tell you to.
+- `_aibos/` is for Personal AIOS plugin state only — don't touch unless I tell you to.
 ```
 
 Show this block to the user. Tell them:
 
-> "Open Cowork → Settings → Cowork → Global instructions → Edit. Add this block at the bottom. Click Save. Tell me when done."
+> "Open Claude settings → Global instructions → Edit. Add this block at the bottom. Click Save. Tell me when done."
 
 Wait for confirmation. Then update the workspace `claude.md` backup to match.
 
@@ -69,7 +69,7 @@ Wait for confirmation. Then update the workspace `claude.md` backup to match.
 
 Tell the user:
 
-> "Let's verify the rules work. In a fresh Cowork task, type: **'Create a one-paragraph test document using anything from my business-brain.md.'** I should ask you which project to save it under, then save it to outputs/[project]/YYYY-MM-DD-test-document.md. Tell me when you've run that test and where the file landed."
+> "Let's verify the rules work. In a fresh Claude desktop task, type: **'Create a one-paragraph test document using anything from my business-brain.md.'** I should ask you which project to save it under, then save it to outputs/[project]/YYYY-MM-DD-test-document.md. Tell me when you've run that test and where the file landed."
 
 Wait. If the file lands in the wrong place, the rules didn't load — have them check the handbook saved correctly.
 
@@ -80,7 +80,7 @@ Append to memory.md:
 ```
 ### YYYY-MM-DD — Phase 6 complete: folder system created
 - **What we worked on:** Created outputs/, projects/, reference/, _aibos/ folders. Added folder routing rules to handbook.
-- **Files touched:** Workspace folders, claude.md (handbook + backup), Settings → Cowork → Global instructions.
+- **Files touched:** Workspace folders, claude.md (handbook + backup), Claude settings → Global instructions.
 - **Open loops:** None.
 - **Next time, do:** Phase 7 (skills tour).
 ```
@@ -91,4 +91,4 @@ Update state.md.
 
 Say:
 
-> "Phase 6 done. The workspace has structure now. Phase 7 is fun — I show you every Cowork AI OS skill with a tiny live demo, so you know what's available. About 15 minutes. Continue?"
+> "Phase 6 done. The workspace has structure now. Phase 7 is fun — I show you every Personal AIOS skill with a tiny live demo, so you know what's available. About 15 minutes. Continue?"

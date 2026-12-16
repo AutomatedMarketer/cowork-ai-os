@@ -1,4 +1,4 @@
-# audit-log.md — Your Cowork AI OS Score Over Time
+# audit-log.md — Your Personal AIOS Score Over Time
 
 Lives in `about-me/audit-log.md`. Every time you run `/audit` or your weekly `/tune-up` fires, a new entry gets appended here.
 
@@ -30,7 +30,7 @@ Each entry uses this shape:
 - **Total:** 54 (baseline)
 - **Context:** 18/25 — about-me/ has 4 of 5 expected files; writing-rules has only 2 samples instead of 3-5.
 - **Connections:** 12/25 — Gmail and Calendar enabled (2 of 7 buckets covered).
-- **Capabilities:** 14/25 — All Cowork AI OS skills installed; no custom skills built yet.
+- **Capabilities:** 14/25 — All Personal AIOS skills installed; no custom skills built yet.
 - **Cadence:** 10/25 — Morning brief scheduled. Weekly tune-up scheduled. No other routines.
 - **Top leverage gap:** Connections — only 2 of 7 buckets are reachable. Adding ClickUp (Tasks bucket) would unlock daily-brief task pulls.
 - **Action taken this week:** Baseline only — no improvements yet.

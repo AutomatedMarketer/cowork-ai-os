@@ -44,7 +44,7 @@ For each platform with Q4 rules:
 **Connector not live:**
 - Walk user through enabling it (click **Connect** in Settings → Customize → Connectors → that platform → authorize on platform's OAuth screen).
 - For each new permission listed, confirm only read scopes are enabled — block anything that mentions sending, posting, writing, or modifying.
-- After connecting, return to Cowork and confirm green status.
+- After connecting, return to Claude desktop and confirm green status.
 - If the user can't connect (workspace admin required, MCP not yet available for the platform), pause this platform. They can:
   - Continue with the other platforms they have connected
   - Come back to this one later by re-running `/onboard-daily-brief` (the skill will pick up at this phase)

@@ -27,9 +27,9 @@ Claude appends one entry per working session, newest at the bottom, using this s
 
 ### 2026-04-15 — Set up Core Setup handbook and About Me files
 
-- **What we worked on:** Installed Cowork AI OS, ran /onboard, completed all 7 phases.
+- **What we worked on:** Installed Personal AIOS, ran /onboard, completed all 7 phases.
 - **Files touched:** `claude.md` (handbook), `about-me/about-me.md`, `about-me/business-brain.md`, `about-me/writing-rules.md`, `about-me/memory.md`, `about-me/connections.md`.
-- **Decisions I made:** Workspace folder is `~/Claude Cowork/`. Primary ICP is solo coaches at $5K–$30K/month. Default tone: "direct, warm-but-sharp."
+- **Decisions I made:** Workspace folder is `~/Personal AIOS/`. Primary ICP is solo coaches at $5K–$30K/month. Default tone: "direct, warm-but-sharp."
 - **Open loops:** writing-rules.md samples are only 2 — should add a third.
 - **Next time, do:** Run /audit to get the baseline 4 C's score, then pick the next project from the recommendations.
 

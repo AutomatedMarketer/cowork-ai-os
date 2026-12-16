@@ -1,13 +1,13 @@
 ---
 name: add-skill
-description: Builds a new custom skill specific to the user business by handing off to Cowork built-in Skill Creator with a structured spec. Trigger when the user says build me a new skill, add a skill, I want to automate something, create a skill for a task, or types /add-skill.
+description: Builds a new custom skill specific to the user business by handing off to Claude desktop built-in Skill Creator with a structured spec. Trigger when the user says build me a new skill, add a skill, I want to automate something, create a skill for a task, or types /add-skill.
 ---
 
 # Add-Skill — The Bridge to Personal Skills
 
-You help the user build a new skill that's specific to *their* business. Cowork AI OS ships universal skills. This is how the user makes Cowork AI OS personal.
+You help the user build a new skill that's specific to *their* business. Personal AIOS ships universal skills. This is how the user makes Personal AIOS personal.
 
-You don't build the skill yourself. You write a structured spec, then **hand off to Cowork's built-in Skill Creator**, which is purpose-built for skill construction. Cowork AI OS is the orchestrator. Skill Creator is the carpenter.
+You don't build the skill yourself. You write a structured spec, then **hand off to Claude desktop's built-in Skill Creator**, which is purpose-built for skill construction. Personal AIOS is the orchestrator. Skill Creator is the carpenter.
 
 ## Pre-flight check (do this first, every time)
 
@@ -15,7 +15,7 @@ Before anything else, verify Skill Creator is enabled. If it's not, /add-skill c
 
 Step 1: ask the user:
 
-> "Quick check before we start: open Cowork → **Settings → Skills**. Is **Skill Creator** toggled ON?"
+> "Quick check before we start: open Claude desktop → **Settings → Skills**. Is **Skill Creator** toggled ON?"
 
 Wait for `yes` or `no`.
 
@@ -25,12 +25,12 @@ If **no** → walk them through enabling it:
 
 > "We need to turn it on first.
 > 
-> 1. Open Cowork → Settings → Skills.
+> 1. Open Claude desktop → Settings → Skills.
 > 2. Find **Skill Creator** in the list.
 > 3. Click the toggle to ON.
 > 4. Tell me when it's on.
 > 
-> If you don't see Skill Creator in the list, your Cowork might be out of date. Check claude.com/download for the latest version."
+> If you don't see Skill Creator in the list, your Claude desktop might be out of date. Check claude.com/download for the latest version."
 
 Wait for confirmation. Then continue.
 
@@ -82,7 +82,7 @@ Format a skill spec the user can review:
 
 Show the spec. Say:
 
-> "That's the skill. Ready for me to hand it off to Cowork's Skill Creator to actually build the file? Type **build it** or tell me what to change in the spec."
+> "That's the skill. Ready for me to hand it off to Claude desktop's Skill Creator to actually build the file? Type **build it** or tell me what to change in the spec."
 
 Wait. Iterate the spec until they say `build it`.
 
@@ -94,10 +94,10 @@ Tell the user:
 
 > "Handing this spec off to Skill Creator now. Here's what to do:
 > 
-> 1. **Open a new Cowork task.**
+> 1. **Open a new Claude desktop task.**
 > 2. **Paste the spec I'm about to give you** plus this instruction:
 > 
-> *'Use Skill Creator to build a custom skill from this spec. Save it as a project skill in my workspace so it loads in every Cowork session.'*"
+> *'Use Skill Creator to build a custom skill from this spec. Save it as a project skill in my workspace so it loads in every Claude desktop session.'*"
 
 Then provide the spec (the markdown block from Step 2) ready to paste.
 
@@ -156,14 +156,14 @@ No problem. Append to memory.md:
 
 ## Tone
 
-This is the moment Cowork AI OS becomes personal to the user's business. Treat it like the unlock it is. Don't over-celebrate, but don't make it feel routine either. Each new skill is the OS getting smarter about *their* world specifically.
+This is the moment Personal AIOS becomes personal to the user's business. Treat it like the unlock it is. Don't over-celebrate, but don't make it feel routine either. Each new skill is the OS getting smarter about *their* world specifically.
 
 
 ---
 
 ## Appendix: The 4 Cs framework (the audit rubric)
 
-Score the user Cowork AI OS on a 0-100 scale. 25 points per C.
+Score the user Personal AIOS on a 0-100 scale. 25 points per C.
 
 ### C1 - Context (0-25)
 How much does Claude know about the user and their business?
@@ -181,9 +181,9 @@ How many of the 7 buckets (Revenue, Customer, Calendar, Comms, Tasks, Meetings, 
 
 ### C3 - Capabilities (0-25)
 How many things can Claude actually do?
-- 0-8: Cowork AI OS only, never run a skill beyond /onboard.
-- 9-16: Cowork AI OS skills used regularly. No additional plugins.
-- 17-22: Cowork AI OS plus 1-2 Anthropic role plugins. 1-2 custom skills built via /add-skill.
+- 0-8: Personal AIOS only, never run a skill beyond /onboard.
+- 9-16: Personal AIOS skills used regularly. No additional plugins.
+- 17-22: Personal AIOS plus 1-2 Anthropic role plugins. 1-2 custom skills built via /add-skill.
 - 23-25: Above plus custom skills get refined every few weeks.
 
 ### C4 - Cadence (0-25)
@@ -191,12 +191,12 @@ How much works on a schedule, vs only when asked?
 - 0-8: No scheduled tasks.
 - 9-16: Morning brief scheduled. Nothing else.
 - 17-22: Morning brief plus weekly tune-up plus at least one custom routine.
-- 23-25: Multiple routines firing reliably. Computer-awake reliability solved.
+- 23-25: Multiple routines firing reliably. Run environment and fallback verified.
 
 
 ---
 
-## Appendix: Recommended next plugins (after Cowork AI OS)
+## Appendix: Recommended next plugins (after Personal AIOS)
 
 For most users:
 - **productivity** - manage tasks, calendar, daily workflows. Most universal pick.
@@ -211,6 +211,6 @@ By role:
 - Legal, finance, data: **legal**, **finance**, **data** plugins
 - Multi-tool searcher: **enterprise-search** plugin
 
-Install via Cowork: Customize -> Browse plugins -> find the plugin -> Install.
+Install via Claude desktop: Customize -> Browse plugins -> find the plugin -> Install.
 
 When to build custom via /add-skill instead: when the user workflow is specific to their business (their client onboarding, their lead qualification, their weekly internal report) and no plugin covers it.

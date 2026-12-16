@@ -1,6 +1,6 @@
 # claude.md — Your Global Instructions (Employee Handbook)
 
-This is the file Claude reads at the start of every Co-Work session. Think of it as the employee handbook for your new AI teammate. Paste this into **Settings → Co-Work → Global Instructions**.
+This is the file Claude reads at the start of every Claude desktop session. Think of it as the employee handbook for your new AI teammate. Paste this into **Claude settings → Global instructions**.
 
 Replace everything inside `{{DOUBLE_BRACES}}` with your own content. Leave the structure intact — Claude relies on the section headers. Keep this file slim. Detail belongs in `about-me/`, not here.
 
@@ -34,7 +34,7 @@ My full identity, business context, and voice live in `about-me/`. **Skills load
 ## Things to never do
 
 - Never send, publish, or post anything automatically. Everything gets drafted and shown to me first.
-- Never write files outside the Co-Work workspace folder without asking permission.
+- Never write files outside the Claude desktop workspace folder without asking permission.
 - Never "always allow" write actions on Gmail, Calendar, or any social/community platform. Those stay on "needs approval" forever.
 - Never use filler phrases ("great question", "certainly", "I'd be happy to"). Just do the thing.
 

@@ -38,7 +38,7 @@ If the user wants to change wording, capture the request, save it to `projects/f
 
 Tell the user:
 
-> *"Now we set up the dry-run. I'll create a folder called `_test-tidy/` inside your Co-Work workspace, and we'll drop a few dummy files in. The skill runs against that folder, produces a plan, you reject — nothing real gets touched.*
+> *"Now we set up the dry-run. I'll create a folder called `_test-tidy/` inside your Claude desktop workspace, and we'll drop a few dummy files in. The skill runs against that folder, produces a plan, you reject — nothing real gets touched.*
 >
 > *Want me to create the folder and 6 dummy files for you? (Yes / let me create them myself)"*
 

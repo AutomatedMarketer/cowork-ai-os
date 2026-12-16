@@ -1,6 +1,6 @@
-# Cowork AI OS — architecture brief
+# Personal AIOS — architecture brief
 
-**TL;DR:** Cowork AI OS is a Claude Cowork plugin that turns Cowork into a personal AI operating system. As of v0.10 (May 2026) it bundles 14 skills, organized into onboarding, daily-work, evolution, maintenance, and discovery. Everything runs locally in Cowork — no hooks, no local MCP servers, no background processes. Self-installed, self-onboarding.
+**TL;DR:** Personal AIOS is a Claude desktop plugin that turns Claude desktop into a personal AI operating system. As of v0.10 (May 2026) it bundles 14 skills, organized into onboarding, daily-work, evolution, maintenance, and discovery. Everything runs locally in Claude desktop — no hooks, no local MCP servers, no background processes. Self-installed, self-onboarding.
 
 This doc explains how the pieces fit together, the architectural principles behind it, and what changed in each major version.
 
@@ -26,7 +26,7 @@ The catalogs are bundled markdown (no remote hosting, no API dependencies) and r
 
 ## v0.9 — the speed fix (May 11, 2026)
 
-**TL;DR:** Cowork was slow because v0.8 told Claude to re-read your entire identity folder on every prompt. v0.9 stops that. Your "Start Up" time drops from ~25 seconds to under 3.
+**TL;DR:** Claude desktop was slow because v0.8 told Claude to re-read your entire identity folder on every prompt. v0.9 stops that. Your "Start Up" time drops from ~25 seconds to under 3.
 
 Nothing about your daily workflow changes. Your identity files (`about-me/`) and your scheduled tasks keep working exactly the same. Skills still know who you are. They just stop loading that context until they actually need it.
 
@@ -34,11 +34,11 @@ Nothing about your daily workflow changes. Your identity files (`about-me/`) and
 
 ## The bug, in one paragraph
 
-The v0.8 handbook (the file pasted into Cowork's Global Instructions during onboarding) contained a line that said:
+The v0.8 handbook (the file pasted into Claude desktop's Global Instructions during onboarding) contained a line that said:
 
 > *"At the start of every session, read every file in `about-me/` before responding to my first message."*
 
-Cowork treated every prompt like a session start, so Claude obediently re-read 5–7 identity files on **every** prompt before answering anything. After a few months of daily use, that was 11,000+ tokens of pre-loaded context per prompt and 20+ seconds of latency. An early student reported losing roughly an hour of working time to it. That bug report drove the v0.9 fix.
+Claude desktop treated every prompt like a session start, so Claude obediently re-read 5–7 identity files on **every** prompt before answering anything. After a few months of daily use, that was 11,000+ tokens of pre-loaded context per prompt and 20+ seconds of latency. An early student reported losing roughly an hour of working time to it. That bug report drove the v0.9 fix.
 
 ---
 
@@ -68,14 +68,14 @@ Previously `about-me/memory.md` was append-only with no rotation — after month
 
 ### 4. `/optimize` — the fix command
 
-If your Cowork ever feels slow, run `/optimize`. The skill:
+If your Claude desktop ever feels slow, run `/optimize`. The skill:
 
 1. Diagnoses what's wrong (old handbook? memory bloat?).
 2. Tells you in plain English what it'll fix.
 3. Waits for your "yes".
 4. Backs up `claude.md` and `memory.md` to `_aibos/backups/` (so `rollback` is always available).
 5. Rewrites your handbook in your workspace, preserving every answer you gave during onboarding.
-6. Shows you the new handbook as a copy-friendly block and walks you through pasting it into Cowork → Settings → Global instructions (this step is unavoidable — Cowork doesn't let plugins edit Global Instructions directly).
+6. Shows you the new handbook as a copy-friendly block and walks you through pasting it into Claude desktop → Settings → Global instructions (this step is unavoidable — Claude desktop doesn't let plugins edit Global Instructions directly).
 7. Archives any memory overflow silently.
 8. Tells you to test with a quick prompt.
 
@@ -95,10 +95,10 @@ If anything looks wrong, type `rollback` and it puts everything back.
 
 ## How to upgrade (existing students)
 
-1. **In Cowork**, type `/plugin update cowork-ai-os`. Wait for it to finish.
+1. **In Claude desktop**, type `/plugin update cowork-ai-os`. Wait for it to finish.
 2. Then type `/optimize`. Follow the on-screen prompts.
-3. When it shows you the new handbook in a code block, copy it, open **Cowork → Settings → Cowork → Global instructions**, replace the existing text, save.
-4. Type **done** in Cowork to confirm.
+3. When it shows you the new handbook in a code block, copy it, open **Claude settings → Global instructions**, replace the existing text, save.
+4. Type **done** in Claude desktop to confirm.
 5. Send a quick prompt — anything. It should respond in under 3 seconds.
 
 Takes ~2 minutes. Identity files preserved. Schedules preserved.
@@ -109,16 +109,16 @@ If something looks off, type `rollback` and it puts everything back.
 
 ## New students
 
-You don't need to do anything special. Run `/onboard` like normal. The new architecture ships from day one. No `/optimize` needed unless your Cowork starts feeling slow later (which it shouldn't, given the auto-archive).
+You don't need to do anything special. Run `/onboard` like normal. The new architecture ships from day one. No `/optimize` needed unless your Claude desktop starts feeling slow later (which it shouldn't, given the auto-archive).
 
 ---
 
 ## Why this matters beyond speed
 
-Token efficiency isn't just about latency — it's about quality. When Cowork was shipping 11,000 tokens of pre-loaded identity context per prompt, Claude had to filter through a lot of noise to find what was actually relevant. Less noise → better focus → better answers. The speed-up is the visible part; the quality lift is the quiet part.
+Token efficiency isn't just about latency — it's about quality. When Claude desktop was shipping 11,000 tokens of pre-loaded identity context per prompt, Claude had to filter through a lot of noise to find what was actually relevant. Less noise → better focus → better answers. The speed-up is the visible part; the quality lift is the quiet part.
 
 ---
 
 ## Credit where credit's due
 
-The principles behind this refactor — progressive disclosure, hot/cold memory split, semantic search before fetch — are well-established in the Anthropic skills documentation and are also implemented beautifully (for Claude Code CLI users) in [claude-mem](https://github.com/thedotmack/claude-mem) by @thedotmack. We can't use claude-mem directly because it's CLI-only and requires local infrastructure Cowork web doesn't support. But the principles are sound and v0.9 applies them in pure-Cowork form.
+The principles behind this refactor — progressive disclosure, hot/cold memory split, semantic search before fetch — are well-established in the Anthropic skills documentation and are also implemented beautifully (for Claude Code CLI users) in [claude-mem](https://github.com/thedotmack/claude-mem) by @thedotmack. We can't use claude-mem directly because it's CLI-only and requires local infrastructure the browser doesn't support. But the principles are sound and v0.9 applies them in pure-Claude desktop form.

@@ -1,14 +1,14 @@
 # Connectors catalog — public overview
 
-This is the public-facing summary of what `/browse-connectors` recommends inside Cowork AI OS. The full machine-readable catalog lives at [`cowork-ai-os/skills/browse-connectors/references/connectors-catalog.md`](../skills/browse-connectors/references/connectors-catalog.md).
+This is the public-facing summary of what `/browse-connectors` recommends inside Personal AIOS. The full machine-readable catalog lives at [`cowork-ai-os/skills/browse-connectors/references/connectors-catalog.md`](../skills/browse-connectors/references/connectors-catalog.md).
 
-Goal: every entry is **verified to work in Claude Cowork** with documented safe permission defaults.
+Goal: every entry is **verified to work in Claude desktop** with documented safe permission defaults.
 
 ---
 
 ## The 7 Connection buckets (the framework)
 
-| # | Bucket | What it means | Unlocks for Cowork AI OS |
+| # | Bucket | What it means | Unlocks for Personal AIOS |
 |---|---|---|---|
 | 1 | **Revenue** | Payments + accounting | Revenue dashboards, deal-value-aware skills |
 | 2 | **Customer** | CRM systems | Lead context in drafts, customer-aware skills |
@@ -58,7 +58,7 @@ Every entry in the catalog ships with safe permission defaults baked into the re
 
 The catalog is hand-curated and small (verified > exhaustive). For everything else:
 
-- **Cowork's built-in browser:** Settings → Customize → Add connector. The official Anthropic + community surface.
+- **Claude desktop's built-in browser:** Settings → Customize → Add connector. The official Anthropic + community surface.
 - **PRs welcome:** if a connector works for you and isn't here, submit a PR at https://github.com/AutomatedMarketer/cowork-ai-os.
 
 ---
@@ -68,4 +68,4 @@ The catalog is hand-curated and small (verified > exhaustive). For everything el
 - Connectors with destructive permissions enabled by default.
 - `send_email` set to anything other than Blocked.
 - Workspace-wide / org-wide OAuth scopes when channel- or folder-specific scopes work.
-- Anything that requires local MCP servers (Cowork doesn't support those — Code does).
+- Anything that requires local MCP servers (Claude desktop doesn't support those — Code does).
