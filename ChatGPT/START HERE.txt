@@ -40,4 +40,4 @@ Prompt index
 16  Friday sales report
 
 Official Codex skill guide
-https://developers.openai.com/codex/skills/
+https://learn.chatgpt.com/docs/build-skills
