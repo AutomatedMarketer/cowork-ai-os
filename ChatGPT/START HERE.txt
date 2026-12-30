@@ -14,6 +14,12 @@ Start onboarding. Ask one question at a time. I run a fictional bakery called La
 
 After setup, try 03 Write in my voice. Ask for a pickup reminder. Check that 9 am is present, no closing time was invented and the draft was never sent. Then use 06 Weekly tune-up on a correction.
 
+Meet Donna, your AI coordinator
+
+Open the Donna folder. Paste 01 Donna prompt into your chat, then paste 02 Practice notes. You can stay in the chat where you did onboarding, or start a new one.
+She lists the tasks, drafts the messages, checks them against the notes and finishes with a Daily Brief. Nothing is sent.
+Check that Dana has Monday, Luis has Tuesday and holiday coverage has no owner. If she picked a name for it, tell her to use only the notes and run it again.
+
 Prompt index
 
 01  Start or resume the nine phases

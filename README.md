@@ -39,6 +39,10 @@ Use one Workspace per client. Keep the five handbook files (rules, personal, bus
 
 A routine starts as a written plan. Automated runs need an available scheduler, explicit consent and verification. For a manual run, paste the prompt with the inputs you have.
 
+## Meet Donna
+
+Each ZIP has a **Donna** folder with two text files: the prompt for an AI coordinator and a set of fictional practice notes. Paste the prompt, then the notes. She turns them into a task list, draft messages and a Daily Brief. She works inside one chat and never sends anything.
+
 ## Prompt index
 
 - 01  Start or resume the nine phases
